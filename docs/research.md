@@ -8,7 +8,7 @@ Pruebas hechas el 16/12/2026 en este PC (CPU). Entornos temporales en `/tmp/tts-
 2. Los checkpoints **oficiales actuales** de Hugging Face sí tienen licencias abiertas (ver abajo). Están en formato Piper 1.5.
 3. **sherpa-onnx (1.13.8 y 2.0.4) no carga esos checkpoints**: rechaza sus símbolos fonéticos de varios caracteres.
 4. **`piper-tts` 1.9.2** sí los carga y permite elegir hablante con `speaker_id`. Su licencia es GPL-3.0-or-later.
-5. Decisión de runtime pendiente (ver `PLAN.md`).
+5. Runtime decidido: `piper-tts` (ver `PLAN.md`).
 
 ## Piper y sherpa-onnx
 

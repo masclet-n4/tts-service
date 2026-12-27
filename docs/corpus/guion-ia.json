@@ -1,0 +1,117 @@
+{
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Buenas tardes y bienvenidos a nuestro resumen diario de noticias. Soy A y junto a B repasamos lo más destacado del día."
+    },
+    {
+      "speaker": "B",
+      "text": "Hola, buenas tardes. Empezamos con política internacional, porque en Serbia hay nuevo presidente según los datos preliminares."
+    },
+    {
+      "speaker": "A",
+      "text": "Sí, según El Mundo, el candidato apodado el profesor ha ganado la Presidencia y pone fin a catorce años de Vucic."
+    },
+    {
+      "speaker": "B",
+      "text": "Y el país queda ahora a la espera de que se forme el nuevo Gobierno, así que habrá que seguir la evolución."
+    },
+    {
+      "speaker": "A",
+      "text": "Cambiando de región, crece la tensión entre Estados Unidos y Cuba por las amenazas de intervención militar de Washington."
+    },
+    {
+      "speaker": "B",
+      "text": "Un grupo de quince naciones caribeñas se ha ofrecido a mediar, en un momento en el que también crecen las voces que piden una negociación política."
+    },
+    {
+      "speaker": "A",
+      "text": "Además, según El País, hay maniobras cerca de las costas cubanas, mientras legisladores de ambos partidos cuestionan una posible operación militar."
+    },
+    {
+      "speaker": "B",
+      "text": "Y en Europa del Este, un nuevo ataque ruso con drones sobre Kyiv ha causado al menos un muerto y seis heridos, uno de ellos grave."
+    },
+    {
+      "speaker": "A",
+      "text": "Según La Vanguardia, los aparatos han alcanzado edificios de viviendas, una casa particular y una gasolinera."
+    },
+    {
+      "speaker": "B",
+      "text": "Pasamos a África, donde una avalancha en Camerún ha dejado veintiuna personas muertas antes de un concierto."
+    },
+    {
+      "speaker": "A",
+      "text": "La tragedia se produjo en los accesos del estadio militar de Yaundé, antes del concierto del rapero Tiakola."
+    },
+    {
+      "speaker": "B",
+      "text": "El Gobierno ha ordenado investigar a la organización del concierto para esclarecer lo sucedido."
+    },
+    {
+      "speaker": "A",
+      "text": "Y en deportes, el Manchester United ha dado señales de vida en Old Trafford con una victoria importante."
+    },
+    {
+      "speaker": "B",
+      "text": "Según El País, el equipo de Pochettino ganó al Nottingham con goles de Tielemans y Rashford."
+    },
+    {
+      "speaker": "A",
+      "text": "Además, cerró su primer partido en diecisiete jornadas sin conceder un gol, una buena noticia tras una racha complicada."
+    },
+    {
+      "speaker": "B",
+      "text": "Cambiando de tema, en España los bomberos han evacuado a diez personas por un incendio en un edificio de oficinas de Madrid."
+    },
+    {
+      "speaker": "A",
+      "text": "El fuego se originó en el cuarto de contadores de la planta menos dos y el humo inundó la caja de la escalera, en la calle Montera."
+    },
+    {
+      "speaker": "B",
+      "text": "También en España, la policía ha intervenido quinientos cuarenta y tres kilos de cocaína en Almería."
+    },
+    {
+      "speaker": "A",
+      "text": "La operación ha dejado al menos dos detenidos, que pasarán mañana lunes a disposición judicial en El Ejido."
+    },
+    {
+      "speaker": "B",
+      "text": "En sociedad, una historia curiosa llega desde un pueblo español de solo cuarenta habitantes."
+    },
+    {
+      "speaker": "A",
+      "text": "Carina, argentina y dueña de una chocolatería, cuenta que su familia llegó desde la Patagonia en dos mil cuatro."
+    },
+    {
+      "speaker": "B",
+      "text": "Llevan veintidós años allí y elaboran bombones con combinaciones poco habituales, como dátiles rellenos de almendra."
+    },
+    {
+      "speaker": "A",
+      "text": "Quien también guarda secretos es Barbie, porque en mil novecientos noventa y ocho tuvo una máquina infantil para enviar mensajes en clave."
+    },
+    {
+      "speaker": "B",
+      "text": "Según Xataka, aquella máquina de escribir era en realidad una especie de máquina Enigma capaz de producir mensajes secretos."
+    },
+    {
+      "speaker": "A",
+      "text": "Y casi nadie se enteró, pese a que se regalaba a niños en Navidad y era de Mattel, una de las mayores empresas de juguetes del mundo."
+    },
+    {
+      "speaker": "B",
+      "text": "Para cerrar, un gesto solidario en Vigo, donde miles de papanoeles en moto han cruzado la ciudad con intención benéfica."
+    },
+    {
+      "speaker": "A",
+      "text": "La edición reunió entre ocho mil y nueve mil motos, también en recuerdo a las víctimas de siniestros viales."
+    },
+    {
+      "speaker": "B",
+      "text": "Hasta aquí nuestro resumen de hoy. Gracias por acompañarnos y buenas tardes."
+    }
+  ],
+  "schema_version": 1
+}

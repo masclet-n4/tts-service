@@ -10,5 +10,9 @@ build/
 output/
 *.wav
 *.onnx
+modelos/
+jobs/
 pb_data/
 .DS_Store
+
+*.mp3

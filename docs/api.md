@@ -1,66 +1,101 @@
-# tts-service — contrato propuesto (borrador)
+# tts-service — contrato HTTP (implementado: adaptador piper)
 
-Servicio Python que convierte un guion de dos hablantes en un MP3 y lo sube a RustFS. Sin base de datos. Propuesta: nada de esto está implementado.
-
-## Configuración de voces
-
-El mapeo voz/hablante vive en configuración, no en la petición: el cliente no elige modelos.
-
-```yaml
-voices:
-  A:
-    model: es_ES-davefx-medium          # Hugging Face oficial, CC0
-    speaker_id: 0
-    credit: "davefx (CC0), Piper"
-  B:
-    model: es_ES-sharvard-medium        # Hugging Face oficial, CC BY 4.0 / CC BY 3.0
-    speaker_id: 1                       # femenina
-    credit: "sharvard (CC BY 4.0 / CC BY 3.0), Piper"
-output:
-  format: mp3
-  sample_rate: 22050
-  bucket: ocr-results                   # por decidir: bucket propio o compartido
-  prefix: podcasts/
-  signed_url_expires_seconds: 3600
-```
-
-Un speaker del guion que no esté en `voices` se rechaza con 400.
+Servicio Python agnóstico por adaptador. Recibe un job con referencias a
+ficheros en RustFS (URLs firmadas), las descarga al crear el job, sintetiza
+con el adaptador elegido y expone el MP3 resultante. Sin base de datos:
+jobs en memoria (un reinicio los pierde; el productor guarda el guion y
+puede reenviar una URL nueva).
 
 ## Endpoints
 
 | Método y ruta | Función |
 |---|---|
-| `GET /alive` | Healthcheck. |
-| `POST /jobs` | Crea un job. Body: `{ "lines": [{ "speaker": "A"|"B", "text": "..." }] }`. Responde `202 { "job_id" }`. |
-| `GET /jobs/{job_id}` | Estado: `{ "status": "queued"|"processing"|"done"|"error", "phase", "audio_key"?, "credits"?, "error"? }`. |
-| `GET /jobs/{job_id}/audio-url` | URL firmada del MP3. Solo si `status = done`; si no, `409`. Responde `{ "url", "expires_in" }`. |
+| `GET /alive` | `{status:"ok", model_loaded}` |
+| `POST /tts/jobs` | Crea un job. `202 {job_id}` |
+| `GET /tts/jobs/{id}` | `{job_id, adapter, status, phase, credits, error?, audio_url?}` |
+| `GET /tts/jobs/{id}/audio` | MP3. `409` si no está `done`; `404` si el job no existe |
 
-Notas:
+Creación de job:
 
-- La síntesis es asíncrona. Un podcast de varios minutos no cabe en una petición HTTP normal.
-- `audio_key` es la clave del objeto en RustFS (`podcasts/<job_id>.mp3`). El audio no viaja por la API.
-- `credits` lista los créditos de las voces usadas. feed-app los guarda con el episodio.
-- La URL firmada se pide cada vez que se reproduce (feed-app redirige). No se guarda en la base de datos porque caduca.
+```json
+{
+  "adapter": "piper",
+  "input": {"kind": "script", "url": "https://rustfs/.../guion.json?X-Amz-Signature=..."},
+  "idempotency_key": "feed-app:episodio-123"
+}
+```
+
+- La URL se descarga **en el POST** (la caducidad no afecta a jobs en cola),
+  solo desde hosts permitidos (`TTS_ALLOWED_HOSTS`, `RUSTFS_ENDPOINT` o
+  `RUSTFS_PUBLIC_ENDPOINT`), con límite de tamaño y timeout. Nunca se
+  loguea la URL ni el texto.
+- `idempotency_key` repetida devuelve el `job_id` existente en el proceso.
+- Cola acotada: máx. 3 jobs pendientes + 1 en síntesis; después, `503`.
+
+## Schema del guion (input.kind = "script", adaptador piper)
+
+```json
+{
+  "schema_version": 1,
+  "lines": [
+    {"speaker": "A", "text": "Buenas tardes.", "pause_ms": 400}
+  ]
+}
+```
+
+`pause_ms` es opcional (default 400, rango 0–2000). Lo produce la capa de
+interpretación (feed-app + ai-interpreter), no este servicio.
+
+## Voces (adaptador piper)
+
+Un solo modelo oficial de Hugging Face, `es_ES-sharvard-medium` (en
+`modelos/`, fuera del git, SHA-256 en `research.md`):
+
+| Speaker | speaker_id | Crédito |
+|---|---|---|
+| A | 0 | sharvard (CC BY 4.0 / CC BY 3.0), Piper |
+| B | 1 | sharvard (CC BY 4.0 / CC BY 3.0), Piper |
+
+Un speaker no mapeado se rechaza con 400 al validar la entrada.
 
 ## Errores
 
-Formato `{ "error": { "code", "message", "details"? } }`, igual que feed-app.
+Formato `{ "error": { "code", "message" } }` (sin detalle interno).
 
 | Código | HTTP | Cuándo |
 |---|---|---|
-| `invalid_json` | 400 | Body que no es JSON. |
-| `validation_failed` | 400 | Speaker no configurado, texto vacío, límites superados. |
-| `not_found` | 404 | `job_id` inexistente. |
-| `conflict` | 409 | Pedir URL de audio de un job que no ha terminado. |
-| `internal` | 500 | Error interno. Sin detalle al cliente. |
+| `invalid_json` | 400 | Body o guion descargado no es JSON válido |
+| `validation_failed` | 400 | Schema, speaker, textos o límites |
+| `unknown_adapter` | 400 | `adapter` no registrado |
+| `host_not_allowed` | 403 | URL fuera de la allowlist (también en redirects) |
+| `download_failed` | 400 | No se pudo descargar la entrada |
+| `input_too_large` | 413 | Entrada > `TTS_DOWNLOAD_MAX_BYTES` (default 1 MB) |
+| `not_found` | 404 | Ruta o `job_id` desconocidos |
+| `conflict` | 409 | Audio pedido antes de `done` |
+| `queue_full` | 503 | Cola llena |
+| `internal` | 500 | Error de síntesis (en el job, campo `error`) |
 
-## Límites iniciales (a ajustar)
+## Límites
 
-- Máximo de líneas y de caracteres por línea (evitar guiones gigantes en un solo job).
-- Texto vacío o solo signos de puntuación: 400.
-- Un solo job de síntesis a la vez por proceso (CPU). Sin cola externa.
+- 40 líneas/job, 500 caracteres/línea, 8.000 caracteres/job.
+- Texto vacío: 400. Una síntesis simultánea por proceso (CPU).
+- Salida: MP3 local temporal del job. El destino final (RustFS, respuesta
+  al cliente o ambos) está **diferido**; ver `PLAN.md`.
 
-## Pendiente
+## Configuración (variables de entorno)
 
-- Confirmar el runtime (piper-tts recomendado; ver `PLAN.md`).
-- Bucket definitivo para el audio.
+| Variable | Default | Uso |
+|---|---|---|
+| `TTS_PORT` / `PORT` | 8000 | Puerto HTTP |
+| `TTS_ALLOWED_HOSTS` | — | Hosts permitidos para URLs de entrada (separados por comas) |
+| `RUSTFS_ENDPOINT`, `RUSTFS_PUBLIC_ENDPOINT` | — | Si están, sus hosts se añaden a la allowlist |
+| `TTS_DOWNLOAD_MAX_BYTES` | 1000000 | Tamaño máximo del JSON |
+| `TTS_MODEL_PATH` | `modelos/es_ES-sharvard-medium.onnx` | Modelo Piper |
+| `TTS_JOBS_DIR` | `jobs/` | Directorio de artefactos por job |
+
+## Adaptadores futuros (solo interfaz prevista)
+
+El núcleo conoce únicamente el ciclo de vida del job. Cada adaptador
+declara su `input_kind` y valida su propia entrada: NotebookLM recibirá
+ficheros-fuente (no líneas), Vast.ai un paquete para ejecutar en GPU a
+demanda. Ninguno está implementado todavía.

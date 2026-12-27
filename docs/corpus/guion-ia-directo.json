@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Buenas tardes y bienvenidos a nuestro resumen diario de noticias. Soy A y junto a B repasamos lo más destacado de la jornada en pocos minutos."
+    },
+    {
+      "speaker": "B",
+      "text": "Hola, A. Empezamos con política internacional, porque en Serbia, según datos preliminares citados por El Mundo, un candidato apodado el profesor ha ganado la Presidencia."
+    },
+    {
+      "speaker": "A",
+      "text": "Se trata, siempre según esa información preliminar, del fin de catorce años de liderazgo de Vucic. El país queda ahora a la espera de la formación del nuevo Gobierno."
+    },
+    {
+      "speaker": "B",
+      "text": "Y seguimos con tensión internacional, porque legisladores republicanos y demócratas han cerrado filas contra una posible ofensiva de Trump en Cuba."
+    },
+    {
+      "speaker": "A",
+      "text": "Cuestionan la legalidad, el coste y las consecuencias de una operación militar. Mientras tanto, congresistas cubanoestadounidenses de Florida respaldan la presión sobre La Habana."
+    },
+    {
+      "speaker": "B",
+      "text": "Cambiando de tema, en Ucrania un nuevo ataque ruso con drones sobre Kyiv ha dejado al menos un muerto y seis heridos, uno de ellos grave, según La Vanguardia."
+    },
+    {
+      "speaker": "A",
+      "text": "Los aparatos alcanzaron edificios de viviendas, una casa particular y una gasolinera. El episodio vuelve a poner el foco en el impacto sobre población civil."
+    },
+    {
+      "speaker": "B",
+      "text": "Otra tragedia, esta vez en Camerún. Veintiún muertos en una avalancha en los accesos del estadio militar de Yaundé, antes del concierto del rapero Tiakola."
+    },
+    {
+      "speaker": "A",
+      "text": "El Gobierno ha ordenado investigar a la organización del concierto. Los hechos se produjeron en la entrada al recinto, según la información publicada por Libertad Digital."
+    },
+    {
+      "speaker": "B",
+      "text": "Y en España, los bomberos han evacuado a diez personas tras un incendio en un edificio de oficinas de la calle Montera, en Madrid."
+    },
+    {
+      "speaker": "A",
+      "text": "El fuego se originó en el cuarto de contadores de la planta menos dos. El humo inundó la caja de la escalera, lo que complicó la evacuación del inmueble."
+    },
+    {
+      "speaker": "B",
+      "text": "También en nuestro país, la Policía ha intervenido quinientos cuarenta y tres kilos de cocaína en Almería, en una operación con al menos dos detenidos."
+    },
+    {
+      "speaker": "A",
+      "text": "Según La Vanguardia, los detenidos pasarán mañana lunes a disposición judicial en El Ejido. Es uno de los golpes recientes contra el tráfico de drogas en la zona."
+    },
+    {
+      "speaker": "B",
+      "text": "Pasamos a economía y sociedad, con una historia que viene desde la Patagonia argentina hasta un pequeño pueblo español de cuarenta habitantes."
+    },
+    {
+      "speaker": "A",
+      "text": "Carina es dueña de una chocolatería allí desde hace veintidós años. Su familia trasladó su conocimiento chocolatero a Europa en dos mil cuatro, según Clarín."
+    },
+    {
+      "speaker": "B",
+      "text": "Bombones con combinaciones poco habituales y dátiles rellenos de almendra forman parte de su catálogo. Dice que están muy contentos con la vida en el pueblo."
+    },
+    {
+      "speaker": "A",
+      "text": "Y ahora, una curiosidad tecnológica. En mil novecientos noventa y ocho, Barbie tuvo una máquina para enviar mensajes en clave que casi nadie llegó a conocer."
+    },
+    {
+      "speaker": "B",
+      "text": "Era una máquina de escribir infantil capaz de producir mensajes secretos, casi como una pequeña Enigma. Así lo cuenta Xataka sobre aquel producto de Mattel."
+    },
+    {
+      "speaker": "A",
+      "text": "Es curioso pensar cuántos niños la recibieron en Navidad sin saber que guardaba ese truco. Una muestra de cómo la tecnología a veces pasa desapercibida."
+    },
+    {
+      "speaker": "B",
+      "text": "Y en deportes, buenas señales para el Manchester United en Old Trafford. El equipo de Pochettino ganó al Nottingham con goles de Tielemans y Rashford."
+    },
+    {
+      "speaker": "A",
+      "text": "Además, según El País, cerró su primer partido en diecisiete jornadas sin conceder un gol. Un respiro importante para un club acostumbrado a exigirse más."
+    },
+    {
+      "speaker": "B",
+      "text": "Volvemos a la cultura con una noticia de cine. Warner Bros prepara una nueva versión de Tienes un email, pensada para la era de la inteligencia artificial."
+    },
+    {
+      "speaker": "A",
+      "text": "La nueva versión estará escrita y dirigida por Jason Orley. La historia original fue rodada por primera vez en mil novecientos cuarenta por Ernst Lubitsch."
+    },
+    {
+      "speaker": "B",
+      "text": "Aquel primer título era El bazar de las sorpresas. Ahora la historia de dos librerías rivales se trasladaría a un contexto muy distinto, el digital actual."
+    },
+    {
+      "speaker": "A",
+      "text": "Para cerrar, un gesto solidario en Vigo. Miles de papanoeles en moto han cruzado la ciudad en recuerdo a las víctimas de siniestros viales."
+    },
+    {
+      "speaker": "B",
+      "text": "La organización logró congregar entre ocho mil y nueve mil motos. Una imagen llamativa, pero con un mensaje serio sobre seguridad vial en estas fechas."
+    },
+    {
+      "speaker": "A",
+      "text": "Con esto hacemos balance de una jornada muy intensa, entre política internacional, sucesos en España, deporte y curiosidades culturales."
+    },
+    {
+      "speaker": "B",
+      "text": "Gracias por acompañarnos un día más. Les esperamos mañana con un nuevo resumen de las noticias más relevantes. Que tengan una buena tarde."
+    }
+  ]
+}

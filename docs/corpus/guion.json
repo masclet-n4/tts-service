@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "lines": [
+    {
+      "speaker": "A",
+      "text": "Buenas tardes. Este es el resumen de noticias de las últimas cinco horas, con 88 titulares recogidos de la prensa."
+    },
+    {
+      "speaker": "B",
+      "text": "Según El Mundo: El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos premiliminares"
+    },
+    {
+      "speaker": "A",
+      "text": "El país está a la espera también de la formación del nuevo Gobierno"
+    },
+    {
+      "speaker": "A",
+      "text": "Según Xataka: En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró"
+    },
+    {
+      "speaker": "B",
+      "text": "Si te dijeran que la máquina de escribir infantil de Barbie que regalaste a tus hijos aquellas navidades era en realidad una especie de máquina Enigma que podía producir mensajes secretos, pensarías que se han vuelto locos. Pero lo cierto es que Mattel , una de las mayores empresas de juguetes del mundo, vendió desde."
+    },
+    {
+      "speaker": "B",
+      "text": "Según Libertad Digital: El paraíso de Mbappé y Ester Expósito: vacaciones de lujo en las Maldivas"
+    },
+    {
+      "speaker": "A",
+      "text": "La intérprete madrileña y el astro galo disfrutan de sus primeras Navidades en un exclusivo complejo del océano Índico."
+    },
+    {
+      "speaker": "A",
+      "text": "Según Libertad Digital: Bomberos evacuan a diez personas y extinguen un incendio en un edificio de oficinas en la calle Montera"
+    },
+    {
+      "speaker": "B",
+      "text": "El fuego se originó en el cuarto de contadores de la planta menos dos y el humo inundó la caja de la escalera."
+    },
+    {
+      "speaker": "B",
+      "text": "Según Libertad Digital: La exótica Navidad de Lamine Yamal y su novia en Abu Dabi: mezquitas, boxeo y un bolso de 9.000 euros"
+    },
+    {
+      "speaker": "A",
+      "text": "El furbolista y su novia comparten en redes sociales su ostentosa escapada a tierras emiratíes."
+    },
+    {
+      "speaker": "A",
+      "text": "Según El Mundo: Detenida la mujer del guardia civil que apareció con heridas de arma blanca e inconsciente en Pontevedra"
+    },
+    {
+      "speaker": "B",
+      "text": "El hombre está aparentemente fuera de peligro y los primeros datos apuntan a que lo ocurrido se enmarca dentro del ámbito familiar"
+    },
+    {
+      "speaker": "B",
+      "text": "Según Libertad Digital: Tragedia en Camerún: 21 muertos en una avalancha antes del concierto del rapero Tiakola"
+    },
+    {
+      "speaker": "A",
+      "text": "La tragedia se produjo en los accesos del estadio militar de Yaundé y el Gobierno ha ordenado investigar a la organización del concierto."
+    },
+    {
+      "speaker": "A",
+      "text": "Según El País: El Manchester United ofrece señales de vida en Old Trafford"
+    },
+    {
+      "speaker": "B",
+      "text": "El equipo de Pochettino gana con tantos de Tielemans y Rashford al Nottingham y cierra además su primer partido en 17 jornadas sin conceder gol"
+    },
+    {
+      "speaker": "B",
+      "text": "Y hasta aquí el resumen. Mañana, más noticias a la misma hora."
+    }
+  ]
+}

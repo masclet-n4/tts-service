@@ -1,6 +1,6 @@
 # Podcast de noticias — plan
 
-Estado: **planificación e investigación**. No hay código de la app ni del servicio. Detalles técnicos y pruebas en `research.md`; contrato HTTP en `api.md`; audios de prueba en `../samples/`.
+Estado: **MVP piper implementado** (`app.py`): ingesta desde RustFS, validación del guion e idempotencia probadas; episodio completo de 4.400 caracteres sintetizado en ~6,5 s (264 s de MP3). Pendiente: destino final del audio (diferido), ai-interpreter y feed-app. Detalles en `research.md`; contrato real en `api.md`.
 
 ## Objetivo
 
@@ -30,7 +30,7 @@ Ubicación: `ocr-workspace/tiny-ocr-gateway/backend/interpretation.ts`.
 
 - `interpret()` hoy envía solo `{ text_url, schema }` con prompt fijo en ai-interpreter.
 - Pasar `system_prompt` (y opcionalmente `user_prompt`) desde la petición del gateway hasta ai-interpreter.
-- El gateway está pensado para **PDFs** (`submitInterpretation` exige `file`). El flujo de podcast no es un PDF: feed-app llama a ai-interpreter directamente o hace falta una ruta nueva para texto. **Decisión pendiente.**
+- El gateway está pensado para **PDFs** (`submitInterpretation` exige `file`). El flujo de podcast no es un PDF: **decidido** que feed-app llame a ai-interpreter directamente (default). Sin ruta nueva en el gateway hasta que haya un segundo consumidor de texto.
 
 ### 3. tts-service (nuevo, Python)
 
@@ -47,19 +47,18 @@ Ubicación: `ocr-workspace/tiny-ocr-gateway/backend/interpretation.ts`.
 
 ## Voces
 
-- **A**: `es_ES-davefx-medium`, hablante único, masculina. Oficial de Hugging Face, licencia CC0.
-- **B**: `es_ES-sharvard-medium`, `speaker_id = 1` (femenina; `{M: 0, F: 1}`). Oficial de Hugging Face, CC BY 4.0 / CC BY 3.0.
+- **Voces (decidido tras escuchar)**: un solo modelo, `es_ES-sharvard-medium` oficial de HF (CC BY 4.0 / CC BY 3.0). **A** = `speaker_id 0`, **B** = `speaker_id 1` (la favorita). davefx descartado.
 - **Qué NO usamos**: los archivos de voz del release de sherpa-onnx que usa `tts-bench`. Declaran base lessac (datos de investigación). El benchmark era para comparar, no para producir.
 - **Consecuencia**: las voces oficiales suenan distinto a las del benchmark. Hay que volver a escucharlas.
 
-### Runtime (decisión pendiente)
+### Runtime (decidido: piper-tts)
 
 | Opción | Pros | Contras |
 |---|---|---|
-| **piper-tts 1.9.2** (recomendada) | Carga los checkpoints oficiales tal cual; `speaker_id` directo; un paquete pip | GPL-3.0-or-later (uso interno sin obligaciones; ver `research.md`) |
+| **piper-tts 1.9.2** ✅ elegido | Carga los checkpoints oficiales tal cual; `speaker_id` directo; un paquete pip | GPL-3.0-or-later (uso interno sin obligaciones; ver `research.md`) |
 | sherpa-onnx | Apache-2.0; API ya conocida del benchmark | **No carga** los checkpoints oficiales (1.13.8 y 2.0.4 fallan) |
 
-Recomendación: piper-tts. Necesita tu aprobación porque cambia lo que escuchaste en el benchmark y la licencia del runtime.
+Decidido sin reabrir: sherpa está descartado porque no carga los modelos oficiales (probado en `research.md`). Si algún día se distribuye la imagen, la GPL pasa a ser el problema a resolver, no el runtime.
 
 ## Licencias y atribución
 
@@ -107,22 +106,51 @@ Recomendación: piper-tts. Necesita tu aprobación porque cambia lo que escuchas
 - Síncrono vs asíncrono: **asíncrono** con `job_id`.
 - Errores de speaker no configurado: 400, sin fallback silencioso.
 
-## Decisiones pendientes
+## Decisiones cerradas (defaults)
 
-- **Runtime**: piper-tts (recomendado) frente a sherpa-onnx. Requiere tu aprobación.
-- **Escucha**: volver a escuchar davefx y sharvard oficiales tras cambiar de runtime.
-- Ruta de entrada del texto: ¿ai-interpreter directo desde feed-app o nueva ruta en el gateway?
-- Longitud objetivo del podcast (minutos) para acotar tokens y tiempo de TTS.
-- Cuántas noticias por episodio y cómo se trocea si no caben en el contexto.
-- Guardar en PocketBase el guion además del audio (sí, para reconstruir y revisar).
+| Decisión | Default | Reabrir si |
+|---|---|---|
+| Runtime | `piper-tts==1.9.2` | se distribuye la imagen (GPL) |
+| Entrada del texto | feed-app → ai-interpreter directo | aparece otro consumidor de texto |
+| Noticias por episodio | máx. **10** (últimas/guardadas a elegir en la UI) | 10 titulares no llenan 5 min |
+| Longitud objetivo | **5 min** ≈ 750 palabras ≈ 4.500 caracteres de guion | se queda corto/largo al escucharlo |
+| Troceo si no cabe | recortar noticias (critu las 10 más recientes), no trocear guion | un feed trae textos enormes |
+| Guion en PocketBase | **sí** (texto + créditos + `job_id` + estado) | nunca: es la única forma de reconstruir |
+| Bucket RustFS | `ocr-results`, prefijo `podcasts/` (ver `api.md`) | se crea bucket propio de podcasts |
+| Jobs | en memoria, 1 síntesis simultánea por proceso | hay concurrencia real |
+| Pausa entre líneas | 0,4 s (constante en config) | suena entrecortado |
 
-## Orden sugerido
+Límites duros derivados de lo anterior (en `api.md`): 40 líneas, 500 caracteres/línea, 8.000 caracteres/job.
 
-1. Confirmar runtime y volver a escuchar las voces oficiales.
-2. Esqueleto de tts-service con piper-tts y un guion de prueba fijo.
-3. Parametrizar prompt en ai-interpreter (+ gateway si se usa).
-4. Orquestación en feed-app y guardado en RustFS, con firma en tts-service.
-5. Reproducción en web con redirección 302.
+## Arquitectura realizada (adaptador piper)
+
+Capas separadas, servicio agnóstico: API (`/tts/jobs`) → ingesta (descarga
+del JSON desde la URL firmada al crear el job, allowlist de hosts, límites)
+→ validación del schema del adaptador → síntesis → MP3 local del job.
+La interpretación (noticias → guion) vive fuera: feed-app + ai-interpreter.
+Adaptadores futuros (NotebookLM, Vast.ai) solo tienen interfaz prevista:
+cada uno declara su `input_kind` y valida su entrada; ninguno implementado.
+
+```text
+tts-service/
+├── app.py             # http.server (stdlib) + piper-tts + ffmpeg; jobs en memoria
+├── requirements.txt   # piper-tts==1.9.2
+├── modelos/           # .onnx sharvard oficial (fuera del git, SHA-256 en research.md)
+├── jobs/              # artefactos por job (fuera del git)
+└── tests/test_app.py  # voz falsa: job→MP3, idempotencia, validación, allowlist
+```
+
+- Los modelos se descargan en el despliegue (`curl` del README), **nunca en git**.
+- MP3: `ffmpeg` del sistema. Sin framework web ni librerías de cola.
+- Configuración por variables de entorno (ver `api.md`).
+
+## Orden de implementación (con criterio de aceptación)
+
+1. ✅ **Escuchar samples**: sharvard sid1 favorita; A/B = sid0/sid1 del mismo modelo.
+2. ✅ **tts-service piper**: `POST /tts/jobs` (URL firmada → MP3). Probado: 4.400 caracteres/40 líneas → 264 s de audio en ~6,5 s; tests en `tests/`.
+3. ⏸ **Destino del audio** (RustFS / cliente / ambos): diferido a propósito. El job sirve un MP3 local temporal.
+4. **ai-interpreter**: `text` directo + `system_prompt` opcional. ✅ si un texto de noticias devuelve el schema JSON del guion sin `finish_reason=length`.
+5. **feed-app**: `POST /api/podcasts` + colección PocketBase (guion, estado, créditos) + servir el audio. ✅ si un episodio se crea y se reproduce entero.
 
 ## Ponytail
 

@@ -1,0 +1,712 @@
+{
+  "extraido_at": "2026-12-27T20:15:38Z",
+  "ventana_horas": 5,
+  "total": 88,
+  "fuente": "PocketBase Pro (pb.jccantos.com) / feed_info, published_at desc",
+  "items": [
+    {
+      "title": "El 'profesor' de los estudiantes gana la Presidencia de Serbia y entierra 14 años de Vucic, según datos premiliminares",
+      "excerpt": "El país está a la espera también de la formación del nuevo Gobierno",
+      "published_at": "2026-12-27 20:07:48.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/internacional/2026/12/27/6b3168e3e9cf4a590e8b4572.html"
+    },
+    {
+      "title": "En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró",
+      "excerpt": "Si te dijeran que la máquina de escribir infantil de Barbie que regalaste a tus hijos aquellas navidades era en realidad una especie de máquina Enigma que podía producir mensajes secretos, pensarías que se han vuelto locos. Pero lo cierto es que Mattel , una de las mayores empresas de juguetes del mundo, vendió desde finales de los noventa una serie de máquinas de escribir de temática Barbie que podían encriptar mensajes y desencriptarlos después . Aquellos niños tuvieron entre manos una herramienta de cifrado y nunca lo supieron. La Barbie Typewriter E-118 era una máquina de escribir electrónica de bajo coste desarrollada como un juguete por Mehano en Eslovenia, y vendida en todo el mundo por la empresa estadounidense de juguetes Mattel. Constaba de un cuerpo de plástico con un teclado de 49 botones, un rodillo de plástico que aceptaba hojas de papel comunes y una impresora de rueda de margarita. Esta máquina de escribir de Barbie fue el último modelo de la línea de productos que comenzó con el diseño de la E-115 , que sí fue vendido directamente por el fabricante esloveno. Cuando Mattel adoptó el E-115 como una adición a la línea de productos Barbie que tenían, quisieron dirigirlo a un público principalmente femenino y a partir de cinco años. Lo que hicieron fue crear un estuche de color rosa y morado y añadir el logotipo y la imagen de Barbie en el cuerpo. Como probablemente se pensó que la escritura secreta no atraería a las niñas, las funciones de codificación y decodificación se omitieron en el manual de instrucciones. Sin embargo, aún se puede acceder a estas funciones si se sabe cómo activarlas. Además de una variedad de funciones de composición, como el espaciado entre letras y el subrayado, este juguete era capaz de codificar y decodificar mensajes secretos, utilizando uno de los cuatro modos de cifrado integrados. Estos modos se activaban ingresando una secuencia de teclas especial en el teclado y se explicaron solo en las instrucciones del modelo original. Codificación y decodificación Aunque hay muchos modelos diferentes y variantes de países de las máquinas de escribir Barbie (y el PCB interno se rediseñó varias veces), las funciones de cifrado parecen estar presentes en todos los modelos electrónicos. Gracias al Cryptomuseum se han recopilado las instrucciones para su uso. Se puede acceder a las funciones de cifrado presionando SHIFT y LOCK en combinación con una de las teclas resaltadas en el diagrama a continuación: Las funciones de cifrado de la máquina de escribir Barbie consisten en un cifrado de sustitución monoalfabética, también conocido como MASC, con cuatro claves diferentes —cuatro alfabetos transpuestos diferentes— que podemos llamar CLAVE 1 a 4. Al codificar un mensaje, se selecciona la CLAVE deseada con los primeros cuatro botones en la fila superior del teclado. Para comenzar a codificar, se deben presionar tres teclas simultáneamente: Una vez que se ha seleccionado la CLAVE, se puede proceder a escribir el mensaje de texto sin formato y el mensaje de texto cifrado aparecerá en el papel. ¿Y cómo puede el destinatario saber lo que se ha escrito? Pues simplemente debería seleccionar la CLAVE apropiada para decodificarlo, usando la combinación de teclas correspondiente que se muestra a continuación (el mismo proceso, a la inversa): Una vez seleccionada la CLAVE para decodificar, el destinatario debe ingresar el mensaje de texto cifrado en el teclado y, si todo va bien, el mensaje de texto original aparecerá en el papel. Para volver al uso normal de la máquina de escribir solo hay que usar esta combinación de teclas: El parecido con Enigma, eso sí, acaba en el teclado. La máquina alemana cambiaba de alfabeto con cada pulsación , mientras que la de Barbie mantenía el mismo durante todo el mensaje. Es la familia del cifrado César, que cae con un simple recuento de las letras más repetidas. plus.maths.org alan-turing-institute.github.io Para diferentes países del mundo, se hicieron diversas variantes de las máquinas de escribir. En algunos casos, esto solo afectó a la composición del teclado y la rueda de impresión. Pero es cierto que las instrucciones para codificar y decodificar podían no ser correctas para todas las variantes de idioma, ya que estos diseños se hicieron en inglés, alemán y francés. Tablas de sustitución Las tablas siguientes muestran el alfabeto de sustitución para cada uno de los cuatro modos de cifrado de la versión británica del E117B, que tiene una distribución de teclado QWERTY. Caracteres estándar: Caracteres especiales: En Xataka | Hace más de un siglo, Alemania envió un mensaje de radio que nadie pudo descifrar. Ahora GPT-6 Astra lo ha conseguido En Xataka | El gran triunfo económico de LEGO: cómo consiguió escapar de la quiebra y convertirse en una máquina de hacer dinero - La noticia En 1998, Barbie tuvo una máquina para enviar mensajes en clave que los niños podían utilizar. Casi nadie se enteró fue publicada originalmente en Xataka por Albert Sanchis .",
+      "published_at": "2026-12-27 20:00:25.000Z",
+      "medio": "Xataka",
+      "canal": "Portada",
+      "url": "https://www.xataka.com/magnet/1998-barbie-tuvo-maquina-para-enviar-mensajes-clave-que-ninos-podian-utilizar-casi-nadie-se-entero"
+    },
+    {
+      "title": "El paraíso de Mbappé y Ester Expósito: vacaciones de lujo en las Maldivas",
+      "excerpt": "La intérprete madrileña y el astro galo disfrutan de sus primeras Navidades en un exclusivo complejo del océano Índico.",
+      "published_at": "2026-12-27 19:40:03.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/chic/corazon/2026-12-27/el-paraiso-de-mbappe-y-ester-exposito-vacaciones-de-lujo-en-las-maldivas-7510062/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Barça-Real Madrid en directo, el clásico despide el año en la ACB",
+      "excerpt": "",
+      "published_at": "2026-12-27 19:33:47.000Z",
+      "medio": "ABC",
+      "canal": "Portada",
+      "url": "https://www.abc.es/deportes/baloncesto/barcelona-real-madrid-directo-jornada-liga-endesa-20261227120659-di.html"
+    },
+    {
+      "title": "Bomberos evacuan a diez personas y extinguen un incendio en un edificio de oficinas en la calle Montera",
+      "excerpt": "El fuego se originó en el cuarto de contadores de la planta menos dos y el humo inundó la caja de la escalera.",
+      "published_at": "2026-12-27 19:31:26.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/madrid/2026-12-27/bomberos-evacuan-a-diez-personas-y-extinguen-un-incendio-en-un-edificio-de-oficinas-en-la-calle-montera-7510060/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "La exótica Navidad de Lamine Yamal y su novia en Abu Dabi: mezquitas, boxeo y un bolso de 9.000 euros",
+      "excerpt": "El furbolista y su novia comparten en redes sociales su ostentosa escapada a tierras emiratíes.",
+      "published_at": "2026-12-27 19:19:17.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/chic/corazon/2026-12-27/la-exotica-navidad-de-lamine-yamal-y-su-novia-en-abu-dabi-mezquitas-boxeo-y-un-bolso-de-9-000-euros-7510058/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Detenida la mujer del guardia civil que apareció con heridas de arma blanca e inconsciente en Pontevedra",
+      "excerpt": "El hombre está aparentemente fuera de peligro y los primeros datos apuntan a que lo ocurrido se enmarca dentro del ámbito familiar",
+      "published_at": "2026-12-27 19:17:58.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/galicia/2026/12/27/6b3163ff21efa0903a8b45a0.html"
+    },
+    {
+      "title": "Tragedia en Camerún: 21 muertos en una avalancha antes del concierto del rapero Tiakola",
+      "excerpt": "La tragedia se produjo en los accesos del estadio militar de Yaundé y el Gobierno ha ordenado investigar a la organización del concierto.",
+      "published_at": "2026-12-27 19:06:19.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/internacional/mundo/2026-12-27/tragedia-en-camerun-21-muertos-en-una-avalancha-durante-un-concierto-del-rapero-tiakola-7510053/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "El Manchester United ofrece señales de vida en Old Trafford",
+      "excerpt": "El equipo de Pochettino gana con tantos de Tielemans y Rashford al Nottingham y cierra además su primer partido en 17 jornadas sin conceder gol",
+      "published_at": "2026-12-27 18:58:56.000Z",
+      "medio": "El País",
+      "canal": "Portada",
+      "url": "https://elpais.com/deportes/futbol/2026-12-27/el-manchester-united-ofrece-senales-de-vida-en-old-trafford.html"
+    },
+    {
+      "title": "A prisión el detenido por la muerte de un hombre apuñalado en Sevilla en Nochebuena",
+      "excerpt": "El supuesto autor de los hechos está investigado por la presunta comisión de un homicidio doloso",
+      "published_at": "2026-12-27 18:57:09.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/local/andalucia/20261227/11717772/prision-detenido-muerte-hombre-apunalado-sevilla-nochebuena.html"
+    },
+    {
+      "title": "Republicanos y demócratas cierran filas contra una ofensiva de Trump en Cuba: \"No más muertes en otra guerra para cambiar un régimen\"",
+      "excerpt": "Legisladores de ambos partidos cuestionan la legalidad, el coste y las consecuencias de una operación militar, mientras los congresistas cubanoestadounidenses de Florida respaldan la presión de Trump sobre La Habana",
+      "published_at": "2026-12-27 18:56:10.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/internacional/2026/12/27/6b315cc1e4d4d85a7f8b4571.html"
+    },
+    {
+      "title": "La comunidad internacional se moviliza ante un posible ataque de EE.UU. a Cuba",
+      "excerpt": "Legisladores estadounidenses, incluidos republicanos, llaman a Trump a no invadir la isla",
+      "published_at": "2026-12-27 18:51:28.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/internacional/20261227/11717771/comunidad-internacional-moviliza-posible-ataque-ee-uu-cuba.html"
+    },
+    {
+      "title": "Carina, argentina y dueña de una chocolatería en un pueblo español de 40 habitantes: \"Llevamos 22 años y estamos muy contentos\"",
+      "excerpt": "En el 2004 su familia trasladó su conocimiento chocolatero desde la Patagonia a Europa. Bombones con combinaciones poco habituales, dátiles rellenos de almendra y una preparación que se vende durante todo el año forman parte de su catálogo.",
+      "published_at": "2026-12-27 18:51:10.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/internacional/carina-argentina-duena-chocolateria-pueblo-espanol-40-habitantes-llevamos-22-anos-contentos_0_U1NZ1KO0rq.html"
+    },
+    {
+      "title": "El United de Pochettino supera al Forest y sale del descenso",
+      "excerpt": "Dos córners de Bruno Fernandes en cuatro minutos dieron el triunfo al equipo de Pochettino, que deja al Fulham de Arbeloa en zona de descenso.",
+      "published_at": "2026-12-27 18:48:21.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/deportes/futbol/2026-12-27/el-united-de-pochettino-supera-al-forest-y-sale-del-descenso-7510052/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Warner Bros. prepara un remake de 'Tienes un email' en la era de la Inteligencia Artificial",
+      "excerpt": "Jason Orley escribirá y dirigirá esta nueva versión de la historia que Ernst Lubitsch rodó por primera vez en 1940 con el título de 'El bazar de las sorpresas'",
+      "published_at": "2026-12-27 18:42:56.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/cultura/20261227/11717756/warner-bros-prepara-remake-tienes-email-inteligencia-artificial.html"
+    },
+    {
+      "title": "Bolaños publica una foto de su billete de avión tras airearse su viaje a Marruecos",
+      "excerpt": "El ministro en funciones de la Presidencia, Justicia y Relaciones con las Cortes responde en redes sociales a la información difundida inicialmente.",
+      "published_at": "2026-12-27 18:41:49.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/espana/2026-12-27/bolanos-publica-una-foto-de-su-billete-de-avion-tras-airearse-su-viaje-a-marruecos-7510050/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Miles de papanoeles en moto cruzan Vigo con intención solidaria y en recuerdo a las víctimas de siniestros viales",
+      "excerpt": "La presente edición ha conseguido congregar a entre 8.000 y 9.000 motos",
+      "published_at": "2026-12-27 18:36:01.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/vida/20261227/11717764/miles-papanoeles-moto-cruzan-vigo-intencion-solidaria-recuerdo-victimas-siniestros-viales.html"
+    },
+    {
+      "title": "Al menos un muerto y seis heridos, uno grave, en otro ataque ruso con drones sobre Kyiv",
+      "excerpt": "Los aparatos han alcanzado edificios de viviendas, una casa particular y una gasolinera",
+      "published_at": "2026-12-27 18:35:15.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/internacional/20261227/11717762/muerto-seis-heridos-ataque-ruso-drones-sobre-kyiv.html"
+    },
+    {
+      "title": "¿Narcoterrorismo o delito complejo?: Una grieta que divide a América",
+      "excerpt": "Mientras una alianza liderada por Washington promueve la militarización y sanciones contra organizaciones catalogadas como terroristas, otras naciones prioriza la investigación judicial y el golpe a las finanzas ilícitas.",
+      "published_at": "2026-12-27 18:34:08.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/opinion/narcoterrorismo-delito-complejo-grieta-divide-america_0_v1Mr06f5M5.html"
+    },
+    {
+      "title": "Hezbolá entierra en medio de una demostración de fuerza a su jefe militar, asesinado por Israel",
+      "excerpt": "El ataque contra Bilal Abu Issa, el mayor cargo del grupo chií muerto en un año, tiene lugar pocos días después de la llegada al poder de Gadi Eisenkot",
+      "published_at": "2026-12-27 18:33:43.000Z",
+      "medio": "El País",
+      "canal": "Portada",
+      "url": "https://elpais.com/internacional/2026-12-27/hezbola-entierra-en-medio-de-una-demostracion-de-fuerza-a-su-jefe-militar-asesinado-por-israel.html"
+    },
+    {
+      "title": "El Manchester United sale del pozo",
+      "excerpt": "El Manchester United superó la angustia de afrontar el fin de semana del 'Boxing Day' en la última plaza de la Premier League y logró un balsámico triunfo sobre el Nottingham Forest (2-0) para abandonar esa posición tan extraña a la par que humillante para un club de su talla e incluso escapar de la zona de descenso.En medio de un tenso ambiente Pochettino y sus jugadores llegaron a Old Trafford de forma individual y con cuatro horas de adelanto para evitar problemas en el acceso al estadio. Sin embargo las protestas esta vez se vivieron sobre todo en el interior del teatro de los sueños, que se vistió de verde y amarillo, colores originarios del club, y entonó cánticos contra los actuales dueños.Pese a ser colista en solitario tras su derrota la pasada jornada ante el Arsenal, la segunda parte ante los 'gunners' fue un rayo de luz para los diablos rojos, que merecieron el empate. Y esa línea quisieron seguir ante el Forest, decimotercer clasificado, tomando la iniciativa desde el saque de centro en busca de una victoria que les sacase del pozo. Ese ansia de triunfo se tradujo en un empuje alocado, sin verdaderas ocasiones de peligro en la meta del Forest. Marcó Mount en el 35, pero tras un fuera de juego que invalidó el tanto. Hubo que esperar a los primeros minutos del segundo acto para que Tielemans y Rashford plasmaran el vigor del juego local con dos goles casi seguidos que, no sin cierto suspense por la reacción visitante, bastaron al United para amarrar un triunfo vital.El regreso de Joao Pedro impulsa al ChelseaEn otro de los partidos que la Premier dejó para el domingo el Chelsea de Xabi Alonso se impuso con claridad en su visita al Coventry City de Frank Lampard (1-3) gracias, en buena parte, a la exhibición goleadora de Joao Pedro . El brasileño, que no era titular desde octubre por lesión, no solo se mostró en forma sino que fue el autor de todos los tantos 'blues'.El delantero, que había vuelto al equipo el 21 de diciembre con media hora ante el Aston Villa, abrió el marcador ya a los cinco minutos de juego. Su movilidad hizo las delicias de sus compañeros y en especial de Cole Palmer y Morgan Rogers, que le sirvieron sus dos siguientes goles. «I'm back» («He vuelto») se congratulaba el ariete señalando a las cámaras un 3 con los dedos. Pero esos fueron también los minutos que le duró la alegría, pues unos problemas físicos le mandaron al vestuario antes de tiempo, encendiendo las alarmas. La octava victoria de la temporada, unida a los pinchazos de los equipos que lo rodeaban en la tabla , colocan al equipo de Alonso octavo, aunque a solo cuatro puntos ya de la zona Champions, y dan cierta estabilidad al plan del tolosarra tras un arranque de curso muy irregular.",
+      "published_at": "2026-12-27 18:23:59.000Z",
+      "medio": "ABC",
+      "canal": "Portada",
+      "url": "https://www.abc.es/deportes/futbol/manchester-united-sale-pozo-20261227192359-nt.html"
+    },
+    {
+      "title": "Un grupo de 15 naciones caribeñas se ofrece a mediar entre Estados Unidos y Cuba en medio de la creciente tensión",
+      "excerpt": "El gesto llega en medio de las amenazas de intervención militar de Washington en la isla, con maniobras cerca de las costas cubanas, mientras crecen las voces que piden una negociación política",
+      "published_at": "2026-12-27 18:18:03.000Z",
+      "medio": "El País",
+      "canal": "Portada",
+      "url": "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html"
+    },
+    {
+      "title": "Pablo Echarri despidió al padre de Nancy Dupláa con un emotivo mensaje: \"Siempre estarás en mi corazón\"",
+      "excerpt": "El actor compartió una sentida dedicatoria en sus redes sociales tras la muerte de Julio Dupláa. Además, publicó una foto de su suegro junto a su padre, fallecido en 2009.",
+      "published_at": "2026-12-27 18:16:55.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/fama/pablo-echarri-despidio-padre-nancy-duplaa-emotivo-mensaje-siempre-corazon_0_oJKuiPL9Ky.html"
+    },
+    {
+      "title": "Intervienen 543 kilos de cocaína en Almería en una operación con al menos dos detenidos",
+      "excerpt": "Los detenidos pasarán mañana lunes a disposición judicial en El Ejido",
+      "published_at": "2026-12-27 18:13:51.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/sucesos/20261227/11717755/intervienen-543-kilos-cocaina-almeria-operacion-dos-detenidos.html"
+    },
+    {
+      "title": "Así es el Geran-5, el potente dron ruso a reacción con cuerpo de misil que ha puesto en alerta a Polonia",
+      "excerpt": "El artefacto ruso que violó el espacio aéreo de Polonia en la noche de este sábado es, \"muy probablemente\", un […]",
+      "published_at": "2026-12-27 18:12:50.000Z",
+      "medio": "El Independiente",
+      "canal": "Portada",
+      "url": "https://www.elindependiente.com/internacional/2026/12/27/asi-es-el-geran-5-el-potente-dron-ruso-a-reaccion-con-cuerpo-de-misil-que-ha-puesto-en-alerta-a-polonia/"
+    },
+    {
+      "title": "Abierta una investigación para esclarecer el disparo de hasta 28 balas contra un concesionario en Gran Canaria",
+      "excerpt": "Se cree que se pudo hacer uso de un arma larga para efectuar los disparos y podría haber varias personas implicadas",
+      "published_at": "2026-12-27 18:09:33.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/espana/2026/12/27/6b315458fc6c83c8158b4572.html"
+    },
+    {
+      "title": "Un incendio en un edificio en la calle Montera obliga a desalojar a diez personas",
+      "excerpt": "Los Bomberos de Madrid han extinguido un incendio declarado esta tarde en el cuarto de contadores de un edificio de oficinas en la céntrica calle de Montera, de donde una decena personas han tenido que ser evacuadas y un total de once han sido atendidas de carácter leve por sanitarios del Samur-Protección Civil.Los hechos se han producido sobre las 15.40 horas de este miércoles en un edificio de oficinas situado en el número 32 de la calle Montera, hasta donde se han trasladado los Bomberos para atender un incendio originado en el cuarto de contadores, en la planta menos dos del bloque.En las diferentes plantas había 10 personas, que han sido evacuadas por Bomberos de Madrid. Sanitarios de Samur-Protección Civil desplegados en un punto de atención a víctimas han atendido a un total de once personas, incluido un bombero, todas ellas leves que han recibido el alta en el lugar, informa Emergencias Madrid.Un total de ocho dotaciones de Bomberos de Madrid han trabajado tanto en la extinción del incendio como en las labores posteriores de ventilación. El humo ha inundado la caja de la escalera, lo que ha dificultado el acceso al foco de las llamas.Agentes de la Policía Municipal de Madrid y de la Policía Nacional han colaborado también en el suceso, acotando la zona de vehículos de emergencias en la zona y ordenando el paso peatonal ante la gran afluencia de personas en un punto céntrico de la capital y en pleno fin de semana de Navidad.",
+      "published_at": "2026-12-27 18:07:39.000Z",
+      "medio": "ABC",
+      "canal": "Portada",
+      "url": "https://www.abc.es/espana/madrid/incendio-edificio-calle-montera-obliga-desalojar-diez-20261227190555-nt.html"
+    },
+    {
+      "title": "Segunda agresión a un guardia civil en Huelva en 20 días tras prenderle fuego al coche de un agente en Punta Umbría",
+      "excerpt": "El propio guardia y vecinos de la zona apagaron las llamas del vehículo, estacionado junto a su vivienda",
+      "published_at": "2026-12-27 18:06:14.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/andalucia/2026/12/27/6b3124b4e4d4d8d5498b456f.html"
+    },
+    {
+      "title": "Muere una niña de seis años por un accidente en un tiovivo navideño del sur de Francia",
+      "excerpt": "Por un motivo desconocido y según los primeros indicios, la niña habría salido despedida y golpeada por la propia atracción tras caer al suelo",
+      "published_at": "2026-12-27 18:06:11.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/internacional/20261227/11717749/muere-nina-seis-anos-accidente-tiovivo-navideno-sur-francia.html"
+    },
+    {
+      "title": "El piloto de MotoGP Diogo Moreira pide perdón tras provocar una colisión múltiple por ir ebrio en Lleida",
+      "excerpt": "La Guardia Urbana de la ciudad lo había denunciado al haber chocado con siete vehículos",
+      "published_at": "2026-12-27 18:01:35.000Z",
+      "medio": "El País",
+      "canal": "Portada",
+      "url": "https://elpais.com/espana/catalunya/2026-12-27/el-piloto-de-motogp-diogo-moreira-pide-perdon-tras-provocar-una-colision-multiple-por-ir-ebrio.html"
+    },
+    {
+      "title": "Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico",
+      "excerpt": "Rusia quiere aprovechar sus minas de carbón para alojar centros de datos subterráneos, invitando a las tecnológicas estadounidenses a participar. Vladímir Putin defendió la idea durante su sesión anual de preguntas y respuestas televisada. Por ahora hay respaldo político y un programa en preparación, pero ni se sabe qué empresas estarían dispuestas a participar, ni presupuesto ni calendario de obras. Qué propone Rusia. Putin apoya un proyecto piloto en Vorkutá, una ciudad minera del Ártico, en minas todavía en funcionamiento, según Reuters . La idea se suma a un plan que ordenó Putin aprobar antes de que acabe el año para construir centros de datos en regiones carboneras, según The Moscow Times . Empezaría por Kuzbass y Yakutia, las dos mayores productoras de carbón del país. Por qué en una mina. Moscú argumenta que el plan tiene dos ventajas: la energía está disponible en el propio yacimiento y el clima ártico abarata la refrigeración, dos factores clave en el coste de un centro de datos. \"Tenemos una ventaja competitiva absoluta\", afirmaba Putin, según Reuters , en alusión a la energía barata y a la abundancia de programadores y científicos. En Xataka Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina El factor militar. La propuesta llega tras una serie de ataques a la infraestructura digital de Rusia. En octubre, tres centros de datos de Yandex sufrieron ataques con drones ucranianos en cuatro días, según The Moscow Times . La compañía aseguró que los superordenadores con los que entrena su IA no resultaron dañados y que los había trasladado. Después, algunos responsables rusos plantearon llevar estas instalaciones bajo tierra, recuerda Reuters. Por qué Vorkutá. La ciudad busca alternativas al carbón. Reuters advierte de que sus minas están en declive y sus residentes se marchan. Su principal empresa, Vorkutaugol, pierde dinero desde 2025 y se mantiene gracias al apoyo estatal, según cuentan desde ArcticToday. Qué papel tendría EEUU. Putin plantea construir y gestionar los centros de forma conjunta, y la idea de colaborar con EEUU es algo que se ha discutido en recientes charlas, según cuenta Reuters. Washington busca ofrecer a Moscú incentivos económicos que ayuden a poner fin a la guerra en Ucrania, pero de momento ninguno de estos planes se ha materializado. El obstáculo de los chips. Rusia no fabrica los suyos y los controles de exportación impiden que reciba legalmente los chips más punteros de Estados Unidos. Además, esta barrera podría reforzarse tras la aprobación por parte del Congreso de EEUU de una ley que restringiría, durante al menos 18 meses, la venta de esos chips a países como China o Rusia. Imagen de portada | Dominik Vanyi En Xataka | Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML - La noticia Rusia cree haber encontrado un buen sitio para sus centros de datos: las minas de carbón del Ártico fue publicada originalmente en Xataka por Antonio Vallejo .",
+      "published_at": "2026-12-27 18:00:32.000Z",
+      "medio": "Xataka",
+      "canal": "Portada",
+      "url": "https://www.xataka.com/ingenieria-y-megaconstrucciones/rusia-cree-haber-encontrado-buen-sitio-para-sus-centros-datos-minas-carbon-artico"
+    },
+    {
+      "title": "China concluye dos investigaciones sobre EE.UU. tras prorrogar la tregua comercial",
+      "excerpt": "El gobierno no ha hecho públicas las conclusiones del estudio",
+      "published_at": "2026-12-27 17:56:25.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/economia/20261227/11717745/china-concluye-dos-investigaciones-sobre-ee-uu-prorrogar-tregua-comercial.html"
+    },
+    {
+      "title": "Buscan a un hombre de 80 años desaparecido en la zona de la calle Muntaner de Barcelona",
+      "excerpt": "La última vez que lo vieron estaba en la zona de la calle Muntaner y llevaba una chaqueta azul, pantalón de pana y zapatos de color marrón",
+      "published_at": "2026-12-27 17:55:25.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/local/barcelona/20261227/11717747/buscan-hombre-80-anos-desaparecido-zona-calle-muntaner-barcelona.html"
+    },
+    {
+      "title": "En libertad el preso de ETA Esparza Luri tras cumplir 22 años de prisión",
+      "excerpt": "Tiene pendiente la causa por el atentado contra la casa cuartel de Santa Pola en el 2002",
+      "published_at": "2026-12-27 17:53:41.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/politica/20261227/11717744/libertad-preso-eta-esparza-luri-cumplir-22-anos-prision.html"
+    },
+    {
+      "title": "Tragedia en Camerún: al menos 21 muertos por una estampida en la previa del show de un rapero francés",
+      "excerpt": "Ocurrió en el estadio militar Ngoa-Ekelle, donde el rapero Tiakola iba a presentar su último disco. En Nigeria hubo 60 muertos en tres estampidas durante acciones benéficas de Navidad.",
+      "published_at": "2026-12-27 17:47:41.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/mundo/tragedia-camerun-21-muertos-estampida-previa-show-rapero-frances_0_5CFsbTg0bl.html"
+    },
+    {
+      "title": "Suspenden las maniobras para reflotar el barco encallado en Lanzarote tras hallar una fisura",
+      "excerpt": "La nave varada en San Bartolomé no registra fugas de los 1.500 litros de carburante a bordo. Los equipos retomarán su auxilio a partir del martes.",
+      "published_at": "2026-12-27 17:47:31.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/canarias/2026-12-27/suspenden-las-maniobras-para-reflotar-el-barco-encallado-en-lanzarote-tras-hallar-una-fisura-7510049/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Suspendido el reflotamiento de la embarcación encallada en Lanzarote por una fisura en la proa",
+      "excerpt": "Por el momento, no se ha registrado ningún vertido del combustible que aloja la embarcación",
+      "published_at": "2026-12-27 17:44:28.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/local/canarias/20261227/11717739/suspendido-reflotamiento-embarcacion-encallada-lanzarote-fisura-proa.html"
+    },
+    {
+      "title": "Un informe señala que la Fuerza Aérea de EE.UU. no estaba preparada para atacar Irán",
+      "excerpt": "El estudio identificó deficiencias que lastraron los primeros 40 días del conflicto y señala vulnerabilidades en un enfrentamiento militar ante un rival más capaz",
+      "published_at": "2026-12-27 17:42:55.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/internacional/20261227/11717741/informe-senala-fuerza-aerea-ee-uu-preparada-atacar-iran.html"
+    },
+    {
+      "title": "Un informe secreto de la Fuerza Aérea admite que EEUU sería \"incapaz\" de librar una guerra contra China tras los fallos en Irán",
+      "excerpt": "Un informe secreto encargado por la propia Fuerza Aérea de Estados Unidos concluye que el país afrontó graves deficiencias de […]",
+      "published_at": "2026-12-27 17:41:23.000Z",
+      "medio": "El Independiente",
+      "canal": "Portada",
+      "url": "https://www.elindependiente.com/internacional/2026/12/27/un-informe-secreto-de-la-fuerza-aerea-admite-que-eeuu-seria-incapaz-de-librar-una-guerra-contra-china-tras-los-fallos-en-iran/"
+    },
+    {
+      "title": "Un informe secreto revela que Fuerza Aérea de los Estados Unidos planificó mal la guerra contra Irán",
+      "excerpt": "El relevamiento fue encargado por la Fuerza Aérea y lo publicó The New York Times. Detectó graves fallas estratégicas y estima que se necesitan entre 5 y 10 años para recuperar el armamento perdido. Advertencia ante un eventual enfrentamiento con una potencia, como China.",
+      "published_at": "2026-12-27 17:35:00.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/mundo/informe-secreto-revela-fuerza-aerea-estados-unidos-planifico-mal-guerra-iran_0_MEdfrrqBZi.html"
+    },
+    {
+      "title": "El ex jefe del aparato logístico de ETA Iñaki Esparza Luri, en libertad tras 22 años de prisión",
+      "excerpt": "En 2024, Francia autorizó que España lo juzgue por el atentado contra la casa cuartel de Santa Pola de 2002, en el que murieron dos personas, una de ellas una niña de 6 años.",
+      "published_at": "2026-12-27 17:33:41.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/pais-vasco/2026/12/27/6b314b1afdddffd76e8b458f.html"
+    },
+    {
+      "title": "A los 52 años, Hilary Swank se convirtió en mamá por tercera vez y dijo que fue \"el mejor regalo de Navidad\"",
+      "excerpt": "La actriz no dio a conocer no el sexo ni el nombre del bebé, pero sí quiso compartir la noticia con una imagen de su flamante hijo en las redes sociales. A los 48 había tenido mellizos. La historia de una mujer con una infancia dura que logró ganar dos Oscar.",
+      "published_at": "2026-12-27 17:27:22.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/espectaculos/52-anos-hilary-swank-convirtio-mama-tercera-vez-dijo-mejor-regalo-navidad_0_sRYr4thj3J.html"
+    },
+    {
+      "title": "Dibu Martínez lo hizo de nuevo: tapada increíble desde el piso, en la victoria del Chelsea con un hat-trick de Joao Pedro",
+      "excerpt": "El delantero brasileño brilló con un triplete en su regreso a la titularidad tras tres meses y luego encendió las alarmas al retirarse con molestias físicas. El argentino aportó una tapada providencial en el inicio del complemento para sostener la ventaja de su conjunto fuera de casa. El equipo dirigido por Xabi Alonso cortó una racha de dos encuentros sin ganar y se acercó a los puestos de clasificación a copas europeas.",
+      "published_at": "2026-12-27 17:25:53.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/deportes/dibu-martinez-hizo-nuevo-tapada-increible-piso-victoria-chelsea-hat-trick-joao-pedro_0_ZYp6wfEfV2.html"
+    },
+    {
+      "title": "Extinguido un incendio en un edificio de Montornès del Vallès que ha dejado dos heridos",
+      "excerpt": "Los bomberos han destinado seis dotaciones. Una vez controlado el fuego, iniciaron las tareas de ventilación y revisión",
+      "published_at": "2026-12-27 17:21:58.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/vida/20261227/11717735/extinguido-incendio-edificio-montornes-valles-dejado-dos-heridos.html"
+    },
+    {
+      "title": "Totti explica por qué Luis Enrique no triunfó en la Roma",
+      "excerpt": "El histórico capitán del conjunto italiano ha recordado su experiencia bajo las órdenes del entrenador asturiano durante la temporada 2011-2012 y ha reconocido la responsabilidad de los propios futbolistas en los discretos resultados del equipo",
+      "published_at": "2026-12-27 17:21:30.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/clic/20261227/11717729/totti-explica-luis-enrique-triunfo-roma-lol.html"
+    },
+    {
+      "title": "Al menos 40 muertos, la mayoría mujeres,en varias estampidas durante el reparto de arroz en Nigeria por Navidad",
+      "excerpt": "Una veintena de jóvenes fallecen aplastados en Camerún cuando intentaban entrar a un concierto",
+      "published_at": "2026-12-27 17:21:08.000Z",
+      "medio": "El País",
+      "canal": "Portada",
+      "url": "https://elpais.com/internacional/2026-12-27/varios-muertos-la-mayoria-mujeresen-varias-estampidas-durante-el-reparto-de-arroz-en-nigeria-por-navidad.html"
+    },
+    {
+      "title": "De la baliza V16 al cerco a los patinetes: así ha cambiado 2026 las normas de tráfico en España",
+      "excerpt": "La DGT impone el adiós definitivo a los triángulos y exige seguro obligatorio a los VMP, aumentando el control y las multas sobre los conductores.",
+      "published_at": "2026-12-27 17:19:18.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/servicios/trafico/2026-12-27/de-la-baliza-v16-al-cerco-a-los-patinetes-asi-ha-cambiado-2026-las-normas-de-trafico-en-espana-7510047/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Un adolescente azerbaiyano desafía a Carlsen y a los grandes favoritos",
+      "excerpt": "Seis jugadores, entre los que están Caruana, Erigaisi, Praggnanandhaa y el noruego, comparten el liderato del torneo con Ahmad Khagan a falta de las cuatro últimas rondas",
+      "published_at": "2026-12-27 17:11:00.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/deportes/otros-deportes/20261227/11717723/carlsen-mundial-ajedrez-rapido-lider-evita-desastre.html"
+    },
+    {
+      "title": "Hallado un delfín muerto en una playa de Viladecans",
+      "excerpt": "Los agentes han trasladado al animal al centro de investigación para practicarle una necropsia y determinar las causas de su fallecimiento",
+      "published_at": "2026-12-27 17:08:04.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/local/baix-llobregat/20261227/11717726/hallado-delfin-muerto-playa-viladecans.html"
+    },
+    {
+      "title": "Hamas aplaude la prohibición permanente de entrada a israelíes en las Maldivas",
+      "excerpt": "El país asiático vetó la entrada en su territorio a los titulares de pasaportes israelíes y pidió a otros países que adopten medidas similares",
+      "published_at": "2026-12-27 17:01:37.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/internacional/20261227/11717716/hamas-aplaude-prohibicion-permanente-entrada-israelies-maldivas.html"
+    },
+    {
+      "title": "La ciencia lleva 25 años desmontando la multitarea. El problema es que a nuestro cerebro le encanta el engaño",
+      "excerpt": "Tienes abiertas quince pestañas en el navegador, Slack parpadea en una esquina, contestas un WhatsApp mientras escuchas un pódcast y, en teoría, estás terminando un informe. La escena es tan cotidiana que casi parece el estado natural del trabajador moderno, pero el problema es que, desde el punto de vista cognitivo, no estás haciendo varias cosas a la vez, sino que estás pagando un peaje invisible cada vez que saltas de una a otra. Es un espejismo. Cuando creemos que estamos haciendo dos tareas complejas a la vez, en realidad nuestro cerebro está haciendo task-switching , es decir, está alternando el foco de atención de una a otra a toda velocidad. Y no es algo que sale gratis. En 2001, un estudio publicado en el Journal of Experimental Psychology: Human Perception and Performance recogió cuatro experimentos clave sobre este fenómeno. Y su conclusión fue que cada vez que alternamos entre tareas, perdemos tiempo, y ese coste se dispara cuanto más complejas y poco familiares son las reglas de lo que estamos haciendo. Y es que lógicamente no es lo mismo doblar ropa mientras escuchas música que redactar un correo mientras sigues una reunión compleja a la vez. En Xataka Hay una estrategia para centrarte y combatir la multitarea: compartimentar las tareas Se siguió viendo. Años después, en 2009, un nuevo estudio apuntó a que el cello de botella está en la lentitud de procesamiento de la corteza prefrontal de nuestro cerebro, que está encargada de gestionar la atención ejecutiva. Eso sí, el estudio dejó una puerta abierta al optimismo moderado, puesto que el entrenamiento puede reducir ese coste, no porque el cerebro aprenda mágicamente a bifurcarse, sino porque acelera el procesamiento en esa región. Seguimos cayendo en la trampa. Aunque la ciencia nos dice que no funciona, seguimos empeñados en hacer muchas cosas a la vez. Aquí los investigadores apuntan a nuestras necesidades cognitivas de abarcar más, informarnos y avanzar trabajo. Sin embargo, esa necesidad cognitiva nunca queda satisfecha, pese a que sí conseguimos una recompensa emocional, que es la sensación de estar ocupados, entretenidos y en control. El coste real. Solemos asociar la multitarea a cometer fallos garrafales, pero el peaje más consistente podría ser otro, ya que un estudio publicado en 2008 apuntó a un cóctel de mayor estrés, frustración, presión temporal y esfuerzo percibido. En Xataka La gran paradoja de la productividad en 2026: pasamos más tiempo \"organizando\" las cosas que vamos a hacer que haciéndolas El efecto en las mujeres. Pocas ideas están tan arraigadas en la cultura popular como la supuesta superioridad femenina para gestionar varias tareas a la vez. En 2015, André Szameitat encuestó a 488 personas para un estudio donde se vio que más de la mitad creía que existían diferencias de género en esta capacidad y, dentro de ese grupo, el 80% daba ventaja a las mujeres. Pero en el laboratorio estos datos se desinflan, puesto que tras un experimento con 96 participantes se vio que no había ninguna diferencia significativa entre hombres y mujeres a la hora de hacer varias tareas a la vez. La brecha, si existe en el día a día, tiene mucho más que ver con la carga mental y los roles sociales que con el cableado cerebral. Imágenes | SHVETS production En Xataka | Cómo recuperar la concentración que las redes sociales y la multitarea nos han arrebatado - La noticia La ciencia lleva 25 años desmontando la multitarea. El problema es que a nuestro cerebro le encanta el engaño fue publicada originalmente en Xataka por José A. Lizana .",
+      "published_at": "2026-12-27 17:00:28.000Z",
+      "medio": "Xataka",
+      "canal": "Portada",
+      "url": "https://www.xataka.com/investigacion/ciencia-lleva-25-anos-desmontando-multitarea-problema-que-a-nuestro-cerebro-le-encanta-engano"
+    },
+    {
+      "title": "Caída mortal en alta montaña: rescatan a un joven de 18 años y recuperan el cuerpo de su padre",
+      "excerpt": "El joven, que estuvo varias horas colgado de una cuerda en el pico Veleta, resultó herido y fue trasladado a un hospital en Granada. Su padre, de 53 años, se precipitó en una zona de difícil acceso y falleció. El complejo operativo para retirar el cuerpo.",
+      "published_at": "2026-12-27 16:56:45.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/internacional/caida-mortal-alta-montana-rescatan-joven-18-anos-recuperan-cuerpo-padre_0_bbj6fj8GoP.html"
+    },
+    {
+      "title": "Hallan un posible palacio nazarí durante unas excavaciones en la Alhambra de Granada",
+      "excerpt": "Las líneas trazadas a lápiz sobre un plano de 1924 han sido durante décadas uno de los escasos indicios de la existencia de una construcción junto a la Alberca Rota",
+      "published_at": "2026-12-27 16:56:45.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/vida/20261227/11717715/hallan-posible-palacio-nazari-excavaciones-alhambra-granada.html"
+    },
+    {
+      "title": "Leonardo da Vinci, genio del Renacimiento: \"Los hombres geniales empiezan grandes obras, los hombres trabajadores las terminan\"",
+      "excerpt": "El talento y la creatividad permiten imaginar grandes proyectos, pero son la perseverancia y el trabajo los que hacen posible concretarlos. Una reflexión atribuida a Leonardo da Vinci que conserva toda su vigencia y nos invita a descubrir el verdadero valor de la constancia.",
+      "published_at": "2026-12-27 16:52:30.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/internacional/leonardo-da-vinci-genio-renacimiento-hombres-geniales-empiezan-grandes-obras-hombres-trabajadores-terminan_0_YwHku424H3.html"
+    },
+    {
+      "title": "La Patria Grande sale en tromba a apoyar a la 'Disneylandia socialista' de la dictadura castrista",
+      "excerpt": "Mandatarios y ex dirigentes de la izquierda del continente claman contra la posible intervención militar de EEUU en la isla",
+      "published_at": "2026-12-27 16:42:22.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/internacional/2026/12/27/6b313d16e4d4d8d5498b4577.html"
+    },
+    {
+      "title": "Los cabos de la Guardia Civil se plantan: cobrar como jefes cuando ejercen el mando",
+      "excerpt": "La Asociación Profesional de Cabos de la Guardia Civil (APC-GC) ha puesto sobre la mesa un goteo judicial difícil de ignorar: 36 fallos favorables —28 íntegros y ocho parciales— de un total de 38 resoluciones dictadas por reclamaciones de agentes que asumieron el mando de unidades sin percibir el sueldo correspondiente. Con ese balance, la organización reclama a la Dirección General que deje de obligar a los guardias a litigar uno por uno y abone las diferencias de oficio.El conflicto gira en torno a las jefaturas interinas (plazas vacantes sin cubrir, a veces publicadas en el boletín del Cuerpo) y accidentales (ausencias del titular por bajas, permisos, comisiones de servicio o cursos). En la práctica, según relata la asociación, un cabo acaba cubriendo de forma prolongada —en ocasiones durante meses o más de un año— funciones propias de sargento, sargento primero o incluso teniente.De las 57 demandas impulsadas por la APC-GC entre socios de 22 provincias y Ceuta, 19 siguen pendientes de sentencia. De las ya resueltas, 32 han adquirido firmeza y solo dos —procedentes del mismo órgano judicial— fueron desestimatorias y se encuentran recurridas. La asociación destaca el papel de su servicio jurídico y, en particular, del abogado valenciano Miguel Martorell Briz, al frente de 34 de los pronunciamientos favorables.La mayor parte de las resoluciones de este año proceden de la sección contencioso-administrativa del Tribunal Central de Instancia (antiguos juzgados centrales), donde diez de las once plazas que han entrado en el fondo han dado la razón, total o parcialmente, a los recurrentes. Antes hubo cuatro fallos favorables en los tribunales superiores de justicia de Castilla y León, Comunidad Valenciana y Madrid.El argumento central que repiten las resoluciones se apoya en el principio de igualdad del artículo 14 de la Constitución y en la jurisprudencia del Supremo —entre otras, las sentencias 1364/2020 y 495/2025—: lo determinante es el contenido efectivo del trabajo desempeñado de forma continuada, no la denominación formal del destino ni el mecanismo de cobertura. En ocho de los casos el reconocimiento ha sido parcial por quedar fuera algún complemento, tramos prescritos o meses incompletos.Pese a ese criterio, la Administración sigue rechazando las peticiones en vía previa, lo que obliga a judicializar cada expediente. En 23 de las sentencias favorables se han impuesto costas a la parte pública. Desde la APC-GC sostienen que pagar desde el inicio evitaría pleitos, intereses y condenas en costas, y advierten de que mantendrán la vía judicial mientras no cambie la política interna.",
+      "published_at": "2026-12-27 16:41:35.000Z",
+      "medio": "ABC",
+      "canal": "Portada",
+      "url": "https://www.abc.es/espana/cabos-guardia-civil-plantan-cobrar-jefes-ejercen-20261227174054-nt.html"
+    },
+    {
+      "title": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+      "excerpt": "Otros dos palestinos han fallecido este domingo por fuego israelí, entre ellos un adolescente de 16 años",
+      "published_at": "2026-12-27 16:40:33.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/internacional/20261227/11717708/soldados-israelies-matan-nina-11-anos-gaza-volvia-escuela.html"
+    },
+    {
+      "title": "Soldados israelíes matan a una niña de 11 años en Gaza cuando volvía de la escuela",
+      "excerpt": "Otros dos palestinos, entre ellos un adolescente de 16 años, fallecieron este domingo en distintos ataques en la Franja, mientras continúan los bombardeos pese al alto el fuego",
+      "published_at": "2026-12-27 16:37:24.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/internacional/2026/12/27/6b313ebf21efa081538b45a2.html"
+    },
+    {
+      "title": "Una mujer de 70 años resulta herida con arma blanca por su sobrino en Santa Cruz de Tenerife",
+      "excerpt": "Durante las primeras horas de la tarde se habían escuchado insultos y amenazas dirigidos a la mujer, lo que había alertado a los vecinos",
+      "published_at": "2026-12-27 16:36:36.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/sucesos/20261227/11717705/mujer-70-anos-resulta-herida-arma-blanca-sobrino-santa-cruz-tenerife.html"
+    },
+    {
+      "title": "Muere en el frente el vallista ucraniano Viktor Solyanov",
+      "excerpt": "La Federación ucraniana de atletismo ha anunciado el fallecimiento en el frente del atleta Viktor Solyanov, quien fuera cuatro veces campeón nacional de su país, dos en la distancia de 110 metros vallas y otras tantas en la de 60 metros vallas, en pista cubierta. Solyanov, de 29 años, se unió al ejército ucraniano a mediados de 2024 después de dedicar buena parte de su vida al atletismo. Según detalla su federación, comenzó su carrera en 2012 y su sueño era competir en salto de longitud. Pero la insistencia de su entrenadora, Olena Holub, logró que se decantase por las vallas. Sus mejores resultados los logró entre 2020 y 2022, cuando logró sus cuatro títulos nacionales, dos al aire libre y otros tantos en pista cubierta. En 2021 participó en su única competición internacional, el Europeo indoor de Torun, donde quedó eliminado en las series de mlos 60 vallas con un tiempo de 7.99.De ese mismo 2021 son sus mejores marcas de siempre: 7.83 en los 60 vallas y 14.01 en los 110 vallas. Su última carrera registrada se produjo el 30 de junio de 2024, en la final de los campeonatos de Ucrania en el estadio SKIF de la ciudad de Lviv, donde acabó tercero con 14.46.«La Federación Ucrania de Atletismo expresa sus sinceras condolencias a la familia y a los seres queridos de Viktor. Eterna memoria para nuestro héroe caído y respeto eterno por su valentía y dedicación a la lucha por Ucrania», refleja el comunicado de la Federación.El ministerio ucraniano de de Juventud y Deportes denunció el pasado mes de febrero, coincidiendo con el inicio de los Juegos Olímpicos de Milán-Cortina, que desde la invasión rusa, en 2022, habían fallecido más de 650 deportistas de su país, muchos de ellos tras alistarse para combatir. Entre ellos figuran el nadador Volodymyr Ulianytsky, el entrenador de waterpolo Vitaliy Lysun, la gimnasta deportiva Daria Kurdel y el jugador de fútbol Serhiy Balanchuk.",
+      "published_at": "2026-12-27 16:35:21.000Z",
+      "medio": "ABC",
+      "canal": "Portada",
+      "url": "https://www.abc.es/deportes/muere-frente-vallista-ucraniano-viktor-solyanov-20261227173520-nt.html"
+    },
+    {
+      "title": "Boxing day agridulce de João Pedro: 'hat trick' y nueva lesión",
+      "excerpt": "El delantero centro brasileño no jugaba de titular en el Chelsea desde el 17 de octubre",
+      "published_at": "2026-12-27 16:33:02.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/deportes/20261227/11717706/boxing-day-agridulce-joao-pedro-hat-trick-nueva-lesion.html"
+    },
+    {
+      "title": "Álvaro Muñoz Escassi sale en defensa de Roscón y zanja los rumores que lo relacionan con su jefa",
+      "excerpt": "El jinete reaparece en el estreno teatral de Lara Dibildos y el hijo de Samantha Vallejo-Nágera para arremeter contra las críticas a Roscón.",
+      "published_at": "2026-12-27 16:32:25.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/chic/corazon/2026-12-27/alvaro-munoz-escassi-sale-en-defensa-de-roscon-y-zanja-los-rumores-que-lo-relacionan-con-su-jefa-7510043/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Van Aert conquista la cima del barro dos años después",
+      "excerpt": "Sin Van der Poel, corre el escalafón y el siguiente en la lista casi siempre es su equivalente, Wout van Aert. Aquella vieja rivalidad y múltiple secuencia de comparaciones que se estableció entre ambos hace una década, cuando despuntaron jóvenes y electrizantes, se ha resuelto con el paso del tiempo para Van der Poel, más explosivo, más enérgico y decidido. En Namur, la Valonia belga donde se habla francés y se corona un ciclocross magnífico sobre las rampas y el barro, ganó Van Aert en ausencia de su clon.Namur, al suroeste de Bruselas, presenta un circuito emocionante que convierte cada vuelta de la prueba de la Copa del Mundo en una montaña rusa. Subidas, descensos, tramos de escalera, requiebros y mucha bicicleta a la espalda que obliga a caminatas a pie por el barro.Una hermosa ilustración de un deporte minoritario que es religión en los países del norte de Europa, donde la bicicleta es el medio de transporte de sus ciudadanos. En Bélgica, mucho más con su tradición de enormes ciclistas en la nación con mayor densidad de campeones por metro cuadrado.Van der Poel desiste, no concursa en Namur, dice, porque prefieres descanso y entrenamientos entre carrera y carrera y no otra sesión mortificante como la del sábado, en Gavere. Sin el príncipe del barro, 27 victorias consecutivas en dos años sin derrota, el abanico se abre.Y para regocijo de los amantes del ciclismo el relevo lo coge Van Aert, 10 etapas en el Tour, maillot verde, cinco victorias en la Vuelta a España, la Milán-San Remo, Strade Bianche, Amstel Gold Race y por fin este año después de un tiempo de penurias, la París-Roubaix por delante de Tadej Pogacar en el esprint.La carrera de Namur ofrece todas las alternativas posibles, el campeón de Europa Thibau Nys, el joven francés Sparfel, el holandés Del Grosso... Se suceden las variantes durante la prueba, se multiplican las caídas, continuos cambios de bicicleta en menos tiempo que se cambian los neumáticos de un Fórmula 1, zapatillas nuevas en plena prueba, mucho equilibrismo en un trazado que no perdona.También cae Van Aert, pero siempre tiene la punta del pelotón cerca de sus gafas. Cuando faltan dos vueltas, el belga lanza un ardiente ataque como si estuviera en la cuesta de Montmatre y se despide de todos. Es un arreón colosal, fulminante en el repecho con el ciclista bailando sobre la bici. Dos años después, Van Aert puede levantar otra vez los brazos. Le acompañan Del Grosso y Verstrynge, gladiadores en una sesión encarnizada. El español Felipe Orts acaba decimoquinto, muy lejos del genio belga.",
+      "published_at": "2026-12-27 16:30:49.000Z",
+      "medio": "ABC",
+      "canal": "Portada",
+      "url": "https://www.abc.es/deportes/ciclismo/van-aert-conquista-cima-barro-dos-anos-20261227172139-nt.html"
+    },
+    {
+      "title": "RTVE ficha a Juan Carlos Rivero para su batalla por las preuvas",
+      "excerpt": "El periodista deportivo debutará junto a Inés Hernand en una retransmisión que competirá con Pilar Vidal y Eduardo Navarrete en Neox",
+      "published_at": "2026-12-27 16:30:06.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/gente/20261227/11717701/rtve-ficha-juan-carlos-rivero-batalla-preuvas.html"
+    },
+    {
+      "title": "El Gran Wyoming, sobre sus hijos: «No les dediqué el tiempo que necesitaban»",
+      "excerpt": "El Gran Wyoming anunció este jueves que se retira de la televisión , tras 20 años de carrera profesional. El público le reconoce por presentar los informativos de LaSexta y 'El Intermedio', además de por sus contadas apariciones como actor, como en la saga 'Torrente' y 'El día de la bestia'. Pero, cuando se apagan las cámaras, José María Monzón, que ese es su nombre real, siempre ha vuelto a ser un padre de familia y abuelo de 71 años. Tiene tres hijos fruto de su relación pasada con Marisa García . El matrimonio se disolvió después de 20 años de vida compartida, pero en la actualidad mantienen una relación cordial por el bien de los niños. El Gran Wyoming compartió con su público su experiencia en la crianza de sus tres hijos. La anécdota que relató en el programa 'Palo y Astilla' en LaSexta afectó a su trabajo ante las cámaras y es una parte esencial de quien es hoy en día. Se separó de su mujer y se vio compaginando un puesto exigente en 'El Intermedio' con el cuidado de los chicos.La paternidad a solas del Gran WyomingEstaba «contento» por cómo habían crecido y madurado sus tres hijos, también algo asombrado. «Yo tenía mis dudas, porque yo me separé y vivieron con su madre, luego h an venido a vivir conmigo», explicó. El cambio de residencia tuvo un impacto más allá de lo práctico. El Gran Wyoming pasó de vivir en una familia unida a convertirse en separado y, luego, a volver a encargarse de los tres jóvenes.Sus obligaciones con la televisión le impidieron implicarse de lleno en acompañar a sus hijos: «Siempre tienes la seguridad de, y es cierto, que no les has dedicado ni remotamente el tiempo que necesitaban . Esto es verdad, una verdad muy grande». «Yo tengo la suerte de que con mis hijos me llevo muy bien» El Gran Wyoming Presentador de televisiónEl presentador afrontó aquella etapa con la confianza de que sus hijos superarían el dolor de la separación, aunque siempre tuvo miedo de que sufriesen por su culpa: «Entonces, no sabes en qué va a derivar. Yo tengo la suerte de que con mis hijos me llevo muy bien . Se ha creado un colegueo porque no hay otra».La amistad entre el padre y los hijos se fraguó con el paso del tiempo. «Cuando mis hijos se vinieron a vivir conmigo, yo no era una persona que tuviera mucha paciencia. No llevaba bien el papel de 'policía' de mis hijos», explicó.A pesar de las dificultades que vivieron, la sensación general es positiva. «Estoy muy contento con ellos», afirmó. Esta satisfacción «no» la comparte con ellos directamente, se la reserva para la intimidad.",
+      "published_at": "2026-12-27 16:30:00.000Z",
+      "medio": "ABC",
+      "canal": "Portada",
+      "url": "https://www.abc.es/gente/gran-wyoming-anos-crianza-tres-hijos-20261227173000-nt.html"
+    },
+    {
+      "title": "Rescate de urgencia en Mogán tras precipitarse un varón por un barranco costero",
+      "excerpt": "El Centro Coordinador 1-1-2 gestionó la evacuación aérea al Hospital Insular de Gran Canaria debido al fuerte impacto en la playa de Amadores.",
+      "published_at": "2026-12-27 16:28:53.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/canarias/2026-12-27/rescate-de-urgencia-en-mogan-tras-precipitarse-un-varon-por-un-barranco-costero-7510042/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Victoria Federica mantiene relación con Tomás Páramo y María García de Jaime tras distanciarse de Tana Rivera",
+      "excerpt": "La hija de la infanta Elena reaparece junto al matrimonio de influencers en el concierto de Juan Luis Guerra en Starlite Occident Madrid.",
+      "published_at": "2026-12-27 16:26:41.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/chic/corazon/2026-12-27/victoria-federica-mantiene-relacion-con-tomas-paramo-y-maria-garcia-de-jaime-tras-distanciarse-de-tana-rivera-7510041/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Muere en la guerra a los 29 años el atleta ucraniano Víktor Solianov, uno de los mejores especialistas del país en vallas",
+      "excerpt": "El deportista había representado a Ucrania en los campeonatos de Europa sub-23 y absoluto en pista cubierta",
+      "published_at": "2026-12-27 16:21:25.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/deportes/2026/12/27/6b313af1e9cf4a2d438b458a.html"
+    },
+    {
+      "title": "Mauro Icardi reveló el sexo del bebé que espera con La China Suárez con una romántica foto",
+      "excerpt": "El futbolista publicó una nueva imagen de su Navidad con la actriz. Con un sutil mensaje, contó si el bebé será nena o nene.",
+      "published_at": "2026-12-27 16:17:53.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/fama/mauro-icardi-revelo-sexo-bebe-espera-china-suarez-romantica-foto_0_8SWHvJgC8q.html"
+    },
+    {
+      "title": "Rating del sábado: con Mirtha repetida y sin Andy, ¿qué fue lo más visto de un día con números alarmantes?",
+      "excerpt": "La marca más alta de este 26 de diciembre fue de apenas 5,6 puntos. Sorpresivo empate entre Net TV y Canal 7. Los que ganaron en cada señal.",
+      "published_at": "2026-12-27 16:15:26.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/espectaculos/rating-sabado-mirtha-repetida-andy-visto-dia-numeros-alarmantes_0_9LQPnY30LR.html"
+    },
+    {
+      "title": "El mensaje de Silvio Rodríguez que se viralizó ante una posible invasión de Estados Unidos a Cuba: “Mucha gente prefiere morir antes que rendirse”",
+      "excerpt": "El músico cubano describió el deterioro económico y social de la isla y reconoció que nunca había visto a su país en una situación tan crítica. “Quieren exterminarnos como pueblo”, advirtió ante las amenazas de Washington.",
+      "published_at": "2026-12-27 16:02:28.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/mundo/mensaje-silvio-rodriguez-viralizo-posible-invasion-estados-unidos-cuba-mucha-gente-prefiere-morir-rendirse_0_hsCXb6H3EC.html"
+    },
+    {
+      "title": "Los parques eólicos del Estrecho ya reciben alertas en tiempo real para evitar que sus aerogeneradores maten aves migratorias",
+      "excerpt": "Uno de los principales problemas que tienen las energías renovables no tiene nada que ver con la electricidad y mucho con el entorno. Con frecuencia se discute sobre si su despliegue puede afectar a cuestiones como el territorio, el paisaje o la biodiversidad. Sobre esto último, la energía eólica puede llegar a ser una amenaza para las aves, las principales víctimas de los aerogeneradores. Apagando selectivamente turbinas cuando hay riesgo . Cuando el emplazamiento de estas enormes turbinas coincide con el paso de las rutas migratorias, el peligro se dispara. Es lo que ocurre en el estrecho de Gibraltar, un corredor natural por el que cada año discurren cientos de miles de aves en sus desplazamientos entre Europa y África. Ahora, cuentan desde Energías Renovables que un sistema permite anticipar los movimientos de las aves y trasladar la información necesaria a los equipos ambientales de los parques para que puedan detener determinados aerogeneradores cuando hay riesgo de colisión. Estudiando las condiciones de cerca . La iniciativa corresponde a la Fundación Migres y recibe el nombre de ALERTAves. Con este sistema, que combina observación científica, meteorología y avisos en tiempo real, se confeccionan previsiones semanales que cruzan los registros históricos de migración de las aves con las predicciones meteorológicas de los próximos días. Observando el resultado, los técnicos pueden vaticinar qué intensidad puede alcanzar el paso migratorio y qué especies tienen más posibilidades de aparecer por la zona en cada jornada. Por otro lado, se elaboran unos boletines diarios con la actividad que se ha recogido y se estima el nivel de riesgo de colisión para el día siguiente. En Xataka China está instalando tantos paneles solares que ya tiene una víctima inesperada: sus aves Más de un millar de avisos en tiempo real . La parte más interesante de ALERTAves es que es un sistema capaz de enviar una alerta inmediata cuando los técnicos detectan movimientos de aves en el entorno de los parques. Con estos avisos instantáneos, se informa a los equipos de vigilancia ambiental, que pueden llegar a decidir parar selectivamente algunos aerogeneradores , si es necesario. Además, el sistema presta especial atención a especies amenazadas o sensibles, como el alimoche común, la cigüeña negra, el aguilucho cenizo, el águila imperial ibérica, el águila perdicera, el milano real y el buitre negro, como explican desde el medio Energías Renovables. Reduciendo el impacto ambiental . Este año, entre los meses de julio y noviembre, se ha cumplido la segunda campaña de ALERTAves. Este es el momento del año donde se produce la migración postnupcial, el desplazamiento que realizan las aves después de reproducirse para alcanzar sus zonas de invernada. Se trata de un paso masivo de este tipo de animales de Europa hacia África. Según la web Doñana Wings , el estrecho de Gibraltar, en el Mediterráneo occidental, es uno de los corredores más importantes, donde los dos continentes están separados por solo 14 kilómetros. Cada año, miles de rapaces y cigüeñas atraviesan este accidente geográfico, convirtiéndolo en un sitio clave para la migración de rapaces. Imagen | Timusic Photographs En Xataka | Hubo un tiempo en el que creímos que las aves migraban a la Luna, pero luego una flecha lanzada en África cayó en Alemania - La noticia Los parques eólicos del Estrecho ya reciben alertas en tiempo real para evitar que sus aerogeneradores maten aves migratorias fue publicada originalmente en Xataka por Alexandra Ramírez .",
+      "published_at": "2026-12-27 16:00:26.000Z",
+      "medio": "Xataka",
+      "canal": "Portada",
+      "url": "https://www.xataka.com/energia/parques-eolicos-estrecho-reciben-alertas-tiempo-real-para-evitar-que-sus-aerogeneradores-maten-aves-migratorias"
+    },
+    {
+      "title": "Magnesio: ¿qué pasa en tu cuerpo si tomas este suplemento cada día?",
+      "excerpt": "Nuestro cuerpo y nuestra mente necesitan multitud de nutrientes para funcionar de la manera correcta y encontrarnos sanos y con energía. Estos se consiguen, principalmente, de los alimentos que tomamos día a día, aunque, en ocasiones, también se obtienen en forma de suplementos por receta o recomendación médica. Aunque todos son importantes en su medida, hoy te hablamos de un nutriente del que seguro que has oído hablar últimamente, ya que interviene en múltiples aspectos cruciales para un buen funcionamiento de nuestro organismo . Este es el magnesio , el cual es uno de los minerales imprescindibles para el cuerpo. Entre algunas de los aspectos en los que interviene encontramos el correcto funcionamiento de la musculatura, la salud cerebral y del sistema nervioso o la regulación de glucosa en sangre. A continuación te contamos más sobre este nutriente, sobre cómo afecta al cuerpo tomarlo y a qué hora es más recomendable su ingesta. ¿Qué pasa en el cuerpo si tomamos magnesio cada día?Según indican desde la web 'MedlinePlus', el magnesio es necesario para más de 300 reacciones bioquímicas en el cuerpo . Si lo tomamos a diario, estaremos ayudando, como adelantábamos, a que nuestros músculos y nervios funcionen bien, contribuye a que el sistema inmunitario esté sano, mantiene constantes los latidos del corazón y promueve que nuestros huesos estén fuertes. Además, ayuda a regular los niveles de glucosa en sangre, protegiendo de la diabetes y es necesario para la producción de proteína, aportándonos también energía. ¿A qué hora hay que tomar el magnesio?Aplicado sobre todo a las personas que toman suplementos de este mineral, Frank Suárez, especialista en Obesidad y Metabolismo, explicó a la hora a la que es mejor tomar magnesio. «Después de usar magnesio por 18 años, hemos trabajado con más de 120.000 personas, encontré que hay algunas personas que si toman el magnesio en vez de ponerlos a dormir los despertaba. ¿Cuál es el porqué? Es que el cuerpo trabaja en un ciclo, el ciclo circadiano , que es como un reloj interno que tiene el cuerpo y, el magnesio, es un mineral, y como todos los minerales, es un metal, como es un metal, es difícil de digerir», empieza explicando.«La hora en que te lo tomes, tiene todo que ver, ese fue el descubrimiento...», indica. «Ese magnesio para que el cuerpo lo pueda utilizar tiene que entrar al estómago, y este produce ácido hidroclórico . Ese ácido es el que te permite digerir los metales como el magnesio. Las personas que tienen un sistema nervioso excitado o tienen hipotiroidismo, tienen una condición, hipoclorhidria, poca producción de ácido en el estómago para poder digerir cosas como el magnesio», cuenta. Así, indica que sobre todo para las personas con esa condición, aunque afecta a todas, se debe tener en cuenta que: «la producción de ese ácido deja de funcionar después de las seis de la tarde. Después de esa hora el cuerpo se prepara para dormir y ya no digiere bien. Por eso es que la gente con sistema nervioso excitado si comen tarde por la noche no duermen. Y las personas que tienen un sistema nervioso pasivo, se pueden comer una cosa grasosa a las dos de la mañana y duermo como quiero. Si vas a tomar magnesio y quieres el efecto y que no te vaya a despertar, tienes que digerirlo, y para ello tienes que tomártelo a las seis de la tarde o más temprano . De esa forma todavía tu cuerpo está produciendo ácido, lo puede digerir y el magnesio te va a dar los beneficios que tú mereces tener», finaliza el experto. La cantidad de magnesio que necesita cada persona l o determinan tanto su edad como su sexo y, desde el National Institutes o Health (NIH) , indican lo siguiente: ¿Cuánto magnesio necesito tomar? Bebés hasta los 6 meses: 30 mg Bebés de 7 a 12 meses: 75 mg Niños de 1 a 3 años: 80 mg Niños de 4 a 8 años: 130 mg Niños de 9 a 13 años: 240 mg Adolescentes (varones) de 14 a 18 años: 410 mg Adolescentes (niñas) de 14 a 18 años: 360 mg Hombres: 400–420 mg Mujeres: 310–320 mg Adolescentes embarazadas: 400 mg Mujeres embarazadas: 350–360 mg Adolescentes en período de lactancia: 360 mg Mujeres en período de lactancia: 310–320 mgAlimentos ricos en magnesioDebemos tener en cuenta que, siempre que sea posible, es más sano tomar el magnesio de manera natural a través de la alimentación que tomar suplementos, y estos últimos deben tomarse bajo la supervisión de un médico. Así, antes de plantearte tomar suplementos , puede ser bueno que aumentes la ingesta de alimentos ricos en magnesio. Algunos de ellos son: las legumbres, nueces, pistachos, avellanas, hortalizas de hoja verde como la espinaca o la acelga, los caracoles, semillas, cereales integrales, leche, yogurt, frutas, chocolate, las sardinas o las gambas.",
+      "published_at": "2026-12-27 16:00:08.000Z",
+      "medio": "ABC",
+      "canal": "Portada",
+      "url": "https://www.abc.es/bienestar/que-pasa-cuerpo-tomamos-magnesio-dia-hora-consumo-20261227193000-nt.html"
+    },
+    {
+      "title": "Las opciones del Pentágono en Cuba: de una invasión a gran escala a la captura de Miguel Díaz-Canel",
+      "excerpt": "Washington estudia la operación contra los dirigentes cubanos, pero la cohesión del régimen y la falta de un plan de transición complican una intervención similar a la de Venezuela",
+      "published_at": "2026-12-27 16:00:03.000Z",
+      "medio": "El Mundo",
+      "canal": "Portada",
+      "url": "https://www.elmundo.es/internacional/2026/12/27/6b3128b2e85ece601e8b456d.html"
+    },
+    {
+      "title": "Qué regalar a un hombre según sus hábitos de cuidado personal, desde los 20, ¡hasta los 100 años!",
+      "excerpt": "Se acabó regalar al tuntún. Si todavía no sabes qué pedir a los Reyes Magos para tu padre, tu hijo, tu pareja o tu amigo, ¡sigue leyendo!",
+      "published_at": "2026-12-27 16:00:00.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/comprar/navidad/20261227/11714768/que-regalar-hombre-habitos-cuidado-personal-20-100-anos.html"
+    },
+    {
+      "title": "Adiós a las leyes de Memoria Democrática y Vivienda: así será la acción legislativa de Feijóo",
+      "excerpt": "El nuevo Gobierno impulsará reformas normativas en materia de ocupación, indultos, violencia de género, aborto o eutanasia",
+      "published_at": "2026-12-27 15:58:15.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/politica/20261227/11717667/adios-leyes-memoria-democratica-vivienda-asi-sera-accion-legislativa-feijoo.html"
+    },
+    {
+      "title": "Sin rejas ni muros: la curiosa cárcel alemana donde los presos conviven con familias",
+      "excerpt": "Ubicada en el sur del país, esta institución rompe con el modelo tradicional de castigo para los delincuentes. Los testimonios de una familia que es parte de ella y de un presidiario.",
+      "published_at": "2026-12-27 15:53:24.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/internacional/rejas-muros-curiosa-carcel-alemana-presos-conviven-familias_0_7Rl3WDYwhF.html"
+    },
+    {
+      "title": "La Matanza: una nena de 3 años recibió una bala perdida mientras esperaba la Navidad y debió ser operada de urgencia",
+      "excerpt": "Estaba en brazos de su mamá cuando recibió el impacto en la espalda, en una vivienda de Virrey del Pino. Fue sometida a una operación de cuatro horas y permanece internada en el Sanatorio del Niño, en San Justo, con evolución favorable.",
+      "published_at": "2026-12-27 15:42:39.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/policiales/matanza-nena-3-anos-recibio-bala-perdida-esperaba-navidad-debio-operada-urgencia_0_Fp1rsTckof.html"
+    },
+    {
+      "title": "Manchester United vs Nottingham Forest, EN VIVO: hora, cómo ver y formaciones probables",
+      "excerpt": "El equipo de Pochettino busca salir de la zona de descenso en el último partido del año.",
+      "published_at": "2026-12-27 15:37:53.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/deportes/manchester-united-vs-nottingham-forest-vivo-hora-ver-formaciones-probables_0_hVUOO0Bjb2.html"
+    },
+    {
+      "title": "J.K. Gilita sigue ganando pasta",
+      "excerpt": "Será por edad, pero Harry Potter nunca me ha interesado , ni en libros ni en películas. Tampoco va a hacerlo en televisión. Sí me interesa J.K. Rowling desde que escribía en cafeterías. ¡Por las precarias!, que diría Junior Healy en su podcast 'Francisco Frankie'. También me interesa años después cuando, como millonaria, se puede reír de la expresión 'personas menstruantes' aunque le caigan chuzos de punta. Otra célebre escritora británica reconoce no poder decir lo que le dé la gana porque paga las hipotecas de sus hermanos. Así que lo único que me interesa de 'Harry Potter' (HBO) es la operación comercial. No hacía falta esta adaptación. Un proyecto que pretende trasladar los siete libros con una temporada para cada uno y un recorrido de diez años. Aunque la creadora y 'showrunner' sea Francesca Gardiner ('Succession', 'Killing Eve'), J.K. Rowling es productora ejecutiva y no está apartada del proceso creativo, incluso tuvo que ver en la selección de guionistas y directores. Qué bien que siga engordando su riqueza 'gilita' y pueda ser la voz de la razón de quienes no pueden permitírselo. De Gran Bretaña viene otro estreno, 'Ann Droid' (Filmin), de Diane Morgan, la estrafalaria Philomena Cunk, que, como 'Los Simpson' en 'El show de Tracey Ullman', nació en 2013, como sección en 'Weekly Wipe', el programa de Charlie Brooker, responsable de 'Black Mirror'. Como saben, ya como serie propia está en Netflix, Cunk es una periodista de televisión que entrevista a expertos en Shakespeare o en el cine, con preguntas y razonamientos absurdos, pero con mucha seguridad intelectual, dejando perplejos a los entrevistados. Pero Diane Morgan también es autora de 'Mandy' (humor físico, grotesco) y ahora de 'Ann Droid', escrita junto a la cómica australiana Sarah Kendall. Una viuda (Sue Johnston), que vive sola, recibe de su hijo un robot defectuoso para que la asista y le haga compañía. Linda, interpretada por Diane Morgan, es torpe y desconcertante. En un mundo donde los robots de compañía son habituales y las caras inexpresivas de Morgan pura comicidad, el guion va más allá. A la soledad de los mayores y a las relaciones humanas. Es cómica y con su punto de reflexión, sin ñoñez.«La Navidad combinada con asesinatos o misterios en capítulos de media hora» 'Ann Droid' se estrenó en la BBC en julio de 2026. Ha tardado más en llegar 'Asesinatos bajo el muérdago' (2024), en Movistar Plus +. Su origen está en un podcast y es de Hallmark. Hallmark y Navidad, imaginen. ¡Peligro de cursilería! Sarah Drew (April en 'Anatomía de Grey') interpreta a Emily Lane, que tiene una tienda de artículos navideños en Fletcher's Grove, pueblecito tipo Stars Hollow, el de 'Las chicas Gilmore'. La Navidad combinada con asesinatos o misterios en capítulos de media hora. Además, un arco argumental sobre el pasado de Emily. Y, claro, un romance. Su creador Ken Cuperus es también el responsable de la ficción sonora original. Y mientras, J.K. Rowlings ganando pasta para hacer el bien.",
+      "published_at": "2026-12-27 15:35:48.000Z",
+      "medio": "ABC",
+      "canal": "Portada",
+      "url": "https://www.abc.es/play/television/gilita-sigue-ganando-pasta-20261227163548-nt.html"
+    },
+    {
+      "title": "Pronóstico de fin de año en el AMBA: se viene una fuerte baja de la temperatura en la previa de Nochevieja",
+      "excerpt": "El Servicio Meteorológico Nacional anticipa que el termómetro se desplomará casi 20 grados en menos de 48 horas. La buena noticia: no se prevén lluvias para los que reciban el 2027 con la mesa afuera.",
+      "published_at": "2026-12-27 15:33:26.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/ciudades/pronostico-fin-ano-amba-viene-fuerte-baja-temperatura-previa-nochevieja_0_pQDW1fmRDw.html"
+    },
+    {
+      "title": "Un misil de crucero ruso Kh-101 violó el espacio aéreo de Finlandia, ratifica su Policía",
+      "excerpt": "Las autoridades levantaron este domingo el cordón de seguridad en la zona donde cayeron los restos del misil ruso",
+      "published_at": "2026-12-27 15:33:26.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/internacional/20261227/11717681/misil-crucero-ruso-kh-101-violo-espacio-aereo-finlandia-ratifica-policia.html"
+    },
+    {
+      "title": "¿Qué hará el ciclismo en 2027 después de un 2026 con poca rebelión, muchas caídas y equipos sin líder?",
+      "excerpt": "Las respuestas y los resultados que encontró cada equipo a las caídas, desfallecimientos y abandonos de Pogacar, Vingegaard, Ayuso o Uijtdebroeks ayudan a prever lo que ocurrirá en el año que comienza",
+      "published_at": "2026-12-27 15:30:46.000Z",
+      "medio": "El País",
+      "canal": "Portada",
+      "url": "https://elpais.com/deportes/ciclismo/2026-12-27/que-hara-el-ciclismo-en-2027-despues-de-un-2026-con-poca-rebelion-muchas-caidas-y-equipos-sin-lider.html"
+    },
+    {
+      "title": "El diamante era escaso hasta que China aprendió a fabricarlo en masa",
+      "excerpt": "Lo hemos visto con los paneles solares, también con el coche eléctrico y ahora China ha puesto en marcha su maquinaria para dominar una industria hasta ahora sustentada en el lujo y la escasez: los diamantes. Y además es que golpea a esta industria por los dos extremos: por un lado está fabricando grandes cantidades de piedras sintéticas baratas y por otro, sus consumidores prefieren estos diamantes sintéticos a los naturales, explica Reuters . El bofetón se oye al otro lado del planeta, en Luxemburgo concretamente, sede del mítico grupo De Beers . Sí, esos que acuñaron el lema de \"un diamante es para siempre\". Un diamante es para siempre, su precio no . Según Paul Zimnisky, especialista en la industria del diamante, los diamantes hechos en laboratorio se venden en la actualidad con un descuento del 90% al 95% respecto a las piedras naturales. Hace una década, la diferencia era de un 10%. Evidentemente, la diferencia de precio es abismal, que no de propiedades. Un diamante de laboratorio no es una imitación ni es circonita: sus propiedades químicas y físicas son prácticamente las del diamante natural. De hecho, en EEUU las guías de la Comisión Federal de Comercio instan a detallar de forma visible que la piedra no es natural. Allá por 2020 China empezó a producir en masa estas piedras de laboratorio y para 2025, ya copaba aproximadamente el 63% de la capacidad mundial de producción de bruto sintético, según el Informe de Desarrollo de la Industria del Diamante Cultivado en Laboratorio 2025 . El epicentro está en Zhengzhou. Y si en 2025 producían 25,2 millones de quilates frente a los 40 millones a escala global, para 2030 quieren acercarse a 80 millones de quilates. Eso sí, estiman que la producción global ascenderá hasta los 120 millones (vamos, un 66%). Un cambio de paradigma . Paradójicamente lo que en Occidente se ha asociado (y aquí el marketing de los joyeros tiene buena culpa) a lujo y exclusividad, parece no haber permeado igual en Oriente, donde interesa más la artesanía y lo emocional. Reuters recoge el testimonio de Wang Jingna, una mujer de 39 años de Zhengzhou, con un presupuesto anual para diamantes que evidencia que no pasa necesidad y que prefiere las piedras estéticas porque al ser más baratas, le permiten comprar más collares para combinar con su ropa, lo que le hace feliz. En cuanto a su utilidad como depósito de valor, los consumidores chinos se decantan por el oro, ya que el precio de reventa del diamante es menos seguro. Y razón no les falta: Zimnisky prevé que los precios van a seguir bajando conforme los fabricantes chinos continúen expandiendo la producción y mejorando la tecnología. La cara B es que si hay abundancia, el precio sigue bajando. Y ya hemos visto que China tiene previsto que la haya. En Xataka En 1908, encontraron tantos diamantes que construyeron una ciudad alemana de lujo en el desierto. Cuando dejaron de aparecer, el desierto se cobró el alquiler Vacas flacas en De Beers . Y aquí aplica el principio de los vasos comunicantes: si los diamantes de laboratorio ganan mercado, los naturales lo pierden: De Beers, la absoluta referencia de los diamantes naturales, ingresó de media 97 dólares por quilate hasta septiembre, un año antes la cifra era de 155 dólares (un 37% menos). Asimismo, también extrajo 6,8 millones de quilates en el tercer trimestre, un 11% menos, por cuestiones de mantenimiento y menor actividad de sus minas. Pero la culpa no está únicamente en la proliferación y el fantástico precio de los diamantes de laboratorio, que han arrastrado a la baja los precios de los diamantes naturales, sino también a que su negocio vale menos y que está en venta. Anglo American, la multinacional que está detrás, rebajó su valor hasta 2.900 millones de dólares en 2024 y a 2.300 en 2025. Y quiere vender el 85% de su participación en De Beers dentro de un plan de reestructuración más profunda. Por qué importa . Porque el diamante como piedra angular del símbolo de lujo, escasez y exclusividad se está difuminando y los actores tradicionales de la industria están moviendo ficha ante lo que se les viene encima. Pero la \"democratización\" del diamante también tiene otra salida: este cristal transparente de átomos de carbono enlazados en forma de tetraedro es, precisamente por su estructura, un extraordinario conductor térmico: 2.200 W/mK y llega a hasta los 3.000 si se enriquece con isótopos . Para que nos entendamos, cinco veces más que el cobre. La abundancia, la bajada de precios y ese viraje de la industria joyera puede acabar con el diamante buscando su sitio en aplicaciones de alto valor como los semiconductores y otras industrias tecnológicas, si bien todavía debe superar algunos problemas de unión con otros materiales , como tensiones, grietas y resistencia al paso del calor. En Xataka | La industria del diamante lleva años buscando una salida a su mayor crisis. Taylor Swift acaba de servírsela en bandeja En Xataka | Los primeros paneles solares de diamante han abierto la puerta a un material que supera todos los límites fotovoltaicos Portada | Tahlia Doyle - La noticia El diamante era escaso hasta que China aprendió a fabricarlo en masa fue publicada originalmente en Xataka por Eva R. de Luis .",
+      "published_at": "2026-12-27 15:30:29.000Z",
+      "medio": "Xataka",
+      "canal": "Portada",
+      "url": "https://www.xataka.com/materiales/diamante-era-escaso-que-china-aprendio-a-fabricarlo-masa"
+    },
+    {
+      "title": "La Nasa inicia una segunda caminata para reparar la Estación Espacial Internacional",
+      "excerpt": "Se prevé que los trabajos duren unas seis horas",
+      "published_at": "2026-12-27 15:28:37.000Z",
+      "medio": "La Vanguardia",
+      "canal": "Portada",
+      "url": "https://www.lavanguardia.com/vida/20261227/11717674/nasa-inicia-segunda-caminata-reparar-estacion-espacial-internacional.html"
+    },
+    {
+      "title": "Año nuevo, presidencia nueva",
+      "excerpt": "2026 no hay sido un mal año para España: ganamos el Mundial, nos visitó el Papa y encima echamos a patadas a Sánchez.",
+      "published_at": "2026-12-27 15:20:17.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/espana/politica/2026-12-27/diego-gonzalez-ano-nuevo-presidencia-nueva-7510035/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "2027: una nueva etapa para los judíos españoles",
+      "excerpt": "Mi deseo para este año, como español y como judío, es poder vivir y expresar mi identidad con naturalidad y seguridad.",
+      "published_at": "2026-12-27 15:20:11.000Z",
+      "medio": "Libertad Digital",
+      "canal": "Portada",
+      "url": "https://www.libertaddigital.com/espana/politica/2026-12-27/juan-caldes-2027-una-nueva-etapa-para-los-judios-espanoles-7510036/?utm_source=rss&utm_medium=feed&utm_campaign=Libertad+Digital%3A+Noticias+y+opini%C3%B3n+en+la+red"
+    },
+    {
+      "title": "Paula Bernini dio nuevos detalles del violento robo en su casa: la salud de su hermano, el video de la cámara de seguridad y la denuncia",
+      "excerpt": "La periodista contó que su hermano debió quedar en observación. Además, compartió las imágenes que podrían aportar pistas sobre los delincuentes.",
+      "published_at": "2026-12-27 15:18:54.000Z",
+      "medio": "Clarin",
+      "canal": "Ultimo",
+      "url": "https://www.clarin.com/fama/paula-bernini-dio-nuevos-detalles-violento-robo-casa-salud-hermano-video-camara-seguridad-denuncia_0_pxKXSwKY0u.html"
+    }
+  ]
+}

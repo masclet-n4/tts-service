@@ -1,0 +1,8 @@
+.git
+.venv
+modelos
+jobs
+__pycache__
+*.mp3
+tests
+samples
